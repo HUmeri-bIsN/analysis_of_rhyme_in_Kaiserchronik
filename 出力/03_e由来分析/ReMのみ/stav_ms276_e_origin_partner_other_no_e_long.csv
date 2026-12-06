@@ -1,0 +1,33 @@
+﻿stratum,unit,partner_vowel,n,ë_obs,ë_exp,è_obs,è_exp,ë_share_of_row,è_share_of_row,ë_obs/exp,è_obs/exp,p_perm,p_holm,ë_examples,è_examples
+2音節韻同士,トークン,a,45,13,15.8,32,29.2,0.295,0.395,0.82,1.1,0.3278,1.0,wër(e)lt : lant / wërden : mèr(e)-garte / ge-schëhen : ge-war(e)n / swërt : swart(e),hèlle : all / ge-slèhte : mügen / wèss(e) : Sahse / ènte : lant
+2音節韻同士,トークン,ei,1,0,0.4,1,0.6,0.0,0.012,0.0,1.54,1.0,1.0,,ge-sèllen : aller-mèiste
+2音節韻同士,トークン,i,36,10,12.7,26,23.3,0.227,0.321,0.79,1.11,0.304,1.0,ge-sprëchen : ge-swîchen / höuwe-schrëcke : dicke / gëben : ge-winnen / ërde : wirde,ge-sèlle : wille / hèlle : wille / zand : wilde / hant : binten
+2音節韻同士,トークン,ie,1,0,0.4,1,0.6,0.0,0.012,0.0,1.54,1.0,1.0,,mèr(e) : schière
+2音節韻同士,トークン,o・ô,14,11,4.9,3,9.1,0.25,0.037,2.23,0.33,0.0006,0.0065,bëten/ane>+ : ge-bot / ge-bëten : ab-got / vëhten : tugen / ver-gëzzen : be-slièzen,wèllen : wèllen / wèllen : volle / ge-schaft : ofte
+2音節韻同士,トークン,u・û・uo,10,3,3.5,7,6.5,0.068,0.086,0.85,1.08,0.7603,1.0,swërt : ant-wurt / ërde : wërden / swërt : quèl(e)n,wèllen : kunnen / kraft : luft / hant : umbe/<.+kêren / vèste : brust
+2音節韻同士,トークン,â,2,1,0.7,1,1.3,0.023,0.012,1.42,0.77,1.0,1.0,ge-sprëchen : rëchen,hër(e)-vart : drâte
+2音節韻同士,トークン,æ,1,1,0.4,0,0.6,0.023,0.0,2.84,0.0,0.357,1.0,swërt : haben,
+2音節韻同士,トークン,î,1,1,0.4,0,0.6,0.023,0.0,2.84,0.0,0.3553,1.0,hëlfe : rîche,
+2音節韻同士,トークン,ü・ö系,14,4,4.9,10,9.1,0.091,0.123,0.81,1.1,0.7689,1.0,rëht : un-zuht / wër(e)lt : ge-schèpfen / swërt : quèl(e)n / ge-lërnen : hoèren,un-krèftig : misel-sühtig / napf : kopf / ènte : zünten/ane>+ / hant : sünte
+2音節韻同士,タイプ,a,42,13,16.1,29,25.9,0.302,0.42,0.81,1.12,0.2343,1.0,wër(e)lt : lant / wërden : mèr(e)-garte / ge-schëhen : ge-war(e)n / swërt : swart(e),wèss(e) : Sahse / ènte : lant / vart : harte / nèr(e)n : mügen
+2音節韻同士,タイプ,ei,1,0,0.4,1,0.6,0.0,0.014,0.0,1.62,1.0,1.0,,ge-sèllen : aller-mèiste
+2音節韻同士,タイプ,i,32,10,12.3,22,19.7,0.233,0.319,0.81,1.12,0.3907,1.0,ge-sprëchen : ge-swîchen / höuwe-schrëcke : dicke / gëben : ge-winnen / ërde : wirde,zand : wilde / hant : binten / ge-sèlle : wille / kraft : schrift
+2音節韻同士,タイプ,ie,1,0,0.4,1,0.6,0.0,0.014,0.0,1.62,1.0,1.0,,mèr(e) : schière
+2音節韻同士,タイプ,o・ô,14,11,5.4,3,8.6,0.256,0.043,2.05,0.35,0.0013,0.0135,bëten/ane>+ : ge-bot / ge-bëten : ab-got / vëhten : tugen / ver-gëzzen : be-slièzen,wèllen : wèllen / wèllen : volle / ge-schaft : ofte
+2音節韻同士,タイプ,u・û・uo,7,2,2.7,5,4.3,0.047,0.072,0.74,1.16,0.705,1.0,swërt : ant-wurt / ërde : wërden,hant : umbe/<.+kêren / vèste : brust / wèllen : kunnen / kraft : luft
+2音節韻同士,タイプ,â,2,1,0.8,1,1.2,0.023,0.014,1.3,0.81,1.0,1.0,ge-sprëchen : rëchen,hër(e)-vart : drâte
+2音節韻同士,タイプ,æ,1,1,0.4,0,0.6,0.023,0.0,2.6,0.0,0.3844,1.0,swërt : haben,
+2音節韻同士,タイプ,î,1,1,0.4,0,0.6,0.023,0.0,2.6,0.0,0.3762,1.0,hëlfe : rîche,
+2音節韻同士,タイプ,ü・ö系,11,4,4.2,7,6.8,0.093,0.101,0.95,1.03,1.0,1.0,rëht : un-zuht / wër(e)lt : ge-schèpfen / swërt : quèl(e)n / ge-lërnen : hoèren,ènte : zünten/ane>+ / hant : sünte / un-krèftig : misel-sühtig / zèl(e)n : er-vüllen
+3音節以上の韻同士,トークン,a,15,8,5.0,7,10.0,0.8,0.35,1.6,0.7,0.0494,0.247,lëben : haben / lëben : ge-haben / lëben : sagen / swëben : be-haben,mènige : ze-samen(e) / ge-schaden : haben / en-gègen(e)/dâr+ : ze-samen(e) / zwèl(i)v : ze-samen(e)
+3音節以上の韻同士,トークン,i,8,0,2.7,8,5.3,0.0,0.4,0.0,1.5,0.0302,0.1815,,mènige : himel / en-gègen(e) : himel / mènige : bil(e)de / mènige : winige
+3音節以上の韻同士,トークン,ou・au,1,0,0.3,1,0.7,0.0,0.05,0.0,1.5,1.0,1.0,,über-rèden : houbeten
+3音節以上の韻同士,トークン,o・ô,1,1,0.3,0,0.7,0.1,0.0,3.0,0.0,0.3357,1.0,swëbel : Constantinopel,
+3音節以上の韻同士,トークン,î,1,0,0.3,1,0.7,0.0,0.05,0.0,1.5,1.0,1.0,,bè(zzi)st : wîs(e)
+3音節以上の韻同士,トークン,ü・ö系,4,1,1.3,3,2.7,0.1,0.15,0.75,1.12,1.0,1.0,swëbel : übel(e),en-gègen(e)/dâr+ : übel / zwèl(i)v : küni(n)g / mènige : küni(n)g
+3音節以上の韻同士,タイプ,a,11,5,3.2,6,7.8,0.714,0.353,1.56,0.77,0.1801,0.9007,lëben : haben / lëben : ge-haben / lëben : sagen / swëben : be-haben,ge-schaden : haben / en-gègen(e)/dâr+ : ze-samen(e) / zwèl(i)v : ze-samen(e) / mènige : ze-samen(e)
+3音節以上の韻同士,タイプ,i,6,0,1.8,6,4.2,0.0,0.353,0.0,1.41,0.1303,0.7821,,en-gègen(e) : himel / mènige : himel / mènige : bil(e)de / mènige : winige
+3音節以上の韻同士,タイプ,ou・au,1,0,0.3,1,0.7,0.0,0.059,0.0,1.41,1.0,1.0,,über-rèden : houbeten
+3音節以上の韻同士,タイプ,o・ô,1,1,0.3,0,0.7,0.143,0.0,3.43,0.0,0.2932,1.0,swëbel : Constantinopel,
+3音節以上の韻同士,タイプ,î,1,0,0.3,1,0.7,0.0,0.059,0.0,1.41,1.0,1.0,,bè(zzi)st : wîs(e)
+3音節以上の韻同士,タイプ,ü・ö系,4,1,1.2,3,2.8,0.143,0.176,0.86,1.06,1.0,1.0,swëbel : übel(e),en-gègen(e)/dâr+ : übel / zwèl(i)v : küni(n)g / mènige : küni(n)g

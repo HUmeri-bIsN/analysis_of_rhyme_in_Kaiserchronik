@@ -1,0 +1,300 @@
+﻿candidate,check,lemma,norm,forms,n_tokens,e_origin_auto,e_origin,cond,cond_weak,ahd_vowel,koebler_head,ms_ae,source,note
+候補,〇,trèhtîn,trehtîn,minntræhtin / mintrehtin / threhtin / trehin / trehten,53,è,è,ht・hs,,,,TRUE,,trehtîn の議論を参照
+候補,〇,mènige,menige,manige / menige / meníge / mæníge,33,è,è,後ろの後ろの i,,a,managī,TRUE,"Köbler 2014, s.v. managī",
+候補,〇,ge-sèrwe,geserwe,geſerewe / geſerwe,2,è,è,rw,,a,sarawen,FALSE,"Köbler 2014, s.v. gisarawi* → sarawen*",E.: germ. *sarwjan
+候補,〇,ge-slèhte,geslehte,geſlæhte,2,è,è,ht・hs,,e,slehti,TRUE,"Köbler 2014, s.v. gislahti (1); Köbler 2014, s.v. slehti* (1)",問題なし
+候補,〇,mèhtig,mehtic,mahtech / mæhtic,2,è,è,ht・hs,,a,mahtīg,TRUE,"Köbler 2014, s.v. mahtīg",第二次ウムラウト
+候補,〇,pfèllelîn,pfellelîn,uellelin,1,è,è,#NAME?,,e,pfelli,FALSE,"Köbler 2014, s.v. pfelli",語釈より推測。E.: germ. *pall-
+候補,〇,ge-wèntelîn,gewendelîn,gewendelin,1,è,è,#NAME?,,,,FALSE,"BMZ, s.v. gewendelîn","stn. kleines, armseliges gewand., ""gewant(d)""からの派生ならウムラウト"
+候補,〇,vèn(e)r(e),venere,uenre,1,è,è,後ろの後ろの i,,a,fanāri,FALSE,"Köbler 2014, s.v. fanāri","E.: s. germ. *fanō-, *fanōn, *fana-, *fanan"
+候補,〇,ge-slèhte,geslehtes,geſlehtes,1,è,è,ht・hs,,e,slehti,FALSE,"Köbler 2014, s.v. slehti* (1)",問題なし
+候補,〇,lèmbelîn,lembelîn,lembelin,1,è,è,#NAME?,,a,lambilīn,FALSE,"Köbler 2014, s.v. lambilīn",問題なし
+候補,〇,schiff-mènige,schifmenige,ſcefmeníge,1,è,è,後ろの後ろの i,,a,managī,FALSE,"Köbler 2014, s.v. managī",
+候補,〇,vrèvel(e),vrevelen,fræuelen,1,è,è,後ろの後ろの i,,a,frafali,TRUE,"Köbler 2014, s.v. frafali",
+候補,〇,vrèvel(e),vrevele,freuele,1,è,è,後ろの後ろの i,,a,frafali,FALSE,"Köbler 2014, s.v. frafali",
+要確認,〇,en-gègen(e),engegene,engegene / imengegene / ingegene / negegene,11,è,è,,後ろの後ろの i?,a,gagan,FALSE,"Köbler 2014, s.v. gagan",ingagani(1)の語形あり
+要確認,〇,en-gègen(e)/dâr+,engegene,engegene / ingegene,6,è,è,,後ろの後ろの i?,a,gagan,FALSE,"Köbler 2014, s.v. gagan",ingagani(1)の語形あり
+要確認,要チェック,vart,verte,uerte,3,è,è,,r+子音,a,fart,FALSE,"Köbler 2014, s.v. fart",
+要確認,〇,en-gègen(e)/<.+rîten,engegene,engegene / ingegene,2,è,è,,後ろの後ろの i?,a,gagan,FALSE,"Köbler 2014, s.v. gagan",
+要確認,要チェック,èrbe,erbe,erbe,2,è,è,,r+子音,i,erbi,FALSE,"Köbler 2014, s.v. erbi",
+要確認,〇,maged,megede,megede / mægede,2,è,è,,後ろの後ろの i?,a,magad,TRUE,"Köbler 2014, s.v. magad",
+要確認,×,napf,nepfe,nepfe / næpfe,2,è,è,,,a,napf,TRUE,"Köbler 2014, s.v. napf",
+要確認,要チェック,hèrte,herten,herten,2,è,è,,r+子音,a,harta,FALSE,"Köbler 2014, s.v. harta",問題なし
+要確認,,èrzenîe,erzenîe,erzenie,1,è,è,後ろの後ろの i,r+子音,,,FALSE,"BMZ, s.v. arzenîe → arzât","意味からするとBMZ, ""ARZÂT , ARZET"": stm. arzt (aus dem mlat. artista)に由来するため、ウムラウト"
+要確認,要チェック,er-stèrben,ersterben,reſterben,1,è,è,,r+子音,e,sterben?,FALSE,"Köbler 2014, s.v. *sterben?",弱変化(E: *starbjan、MWB swV.)
+要確認,要チェック: ただし*wariþa ならかつてはブロック条件に当てはまらなかった,wèrd,wert,wert,1,è,è,,r+子音,e,werid,FALSE,"Köbler 2014, s.v. werid*","E.: s. germ. *wariþa-, *wariþam"
+要確認,要チェック,be-hèrten,beherte,beherte,1,è,è,,r+子音,e,herten,FALSE,"Köbler 2014, s.v. herten",問題なし
+要確認,要チェック,be-hèrten,beherten,beherten,1,è,è,,r+子音,e,herten,FALSE,"Köbler 2014, s.v. herten",問題なし
+要確認,〇,en-gègen(e)/<.+var(e)n,engegene,ingegene,1,è,è,,後ろの後ろの i?,a,gagan,FALSE,"Köbler 2014, s.v. gagan",
+要確認,要チェック,: なぜnorm形がeなのか,geschedete,geſchadete,1,è,è,,後ろの後ろの i?,a,skadōn,FALSE,"Köbler 2014, s.v. skadōn",
+要確認,要チェック,hèrte,herte,herte,1,è,è,,r+子音,a,hart,FALSE,"Köbler 2014, s.v. harti → hart (1)","E.: germ. *hardu-, *harduz"
+要確認,要チェック,hër(e)-vart,herverte,heruerte,1,è,è,,r+子音,a,fart,FALSE,"Köbler 2014, s.v. fart",
+要確認,要チェック,hove-vart,hoveverte,houerte,1,è,è,,r+子音,a,fart,FALSE,"Köbler 2014, s.v. fart",
+要確認,要チェック(×寄り、むしろ一次では),stab,stebe,ſtæbe,1,è,è,,,a,stab,TRUE,"Köbler 2014, s.v. stab (1)",
+要確認,要チェック,stèrken,sterken,ſterken,1,è,è,,r+子音,e,sterken,FALSE,"Köbler 2014, s.v. sterken",
+要確認,要チェック,ver-schèrten,verschertet,uerſcertet,1,è,è,,r+子音,e,skerten,FALSE,"Köbler 2014, s.v. skerten",
+要確認,要チェック,ge-vèrte,geverte,geuerte,1,è,è,,r+子音,a,faran,FALSE,"Köbler 2014, s.v. giferto* → faran",問題なし
+要確認,要チェック(それぞれの構成要素の由来から考えるとどちらも1次の可能性。名前辞典を確認),Mèrhèr(e)n,Merhern,merhærn,1,è,è,,r+子音,,,FALSE,"Förstemann Bd. 1, s.v. MARCA → Marcharius",人名・地名辞典だと現在の地名と対応が取れずらい。研究書などを参照すべきか 【Förstemann、2026-11-20 コーデがスキャンで確認】MARCA「Das wesentliche stammwort ist hier jedenfalls ahd. marah usw. equus」(Sp. 1094)。Marcharius. 6. Maracharius、Marhheri St. G. sec. 9、Mercheri MG. など(Sp. 1096)。第2要素は HARJA(Sp. 760、一覧に Marachar 6・Marcharius 6、Sp. 762)。→ 第1音節の e は a のウムラウト(è)。
+,,hant,hende,dihende / hende / hente / irhende,23,è,è,,,a,hant,FALSE,"Köbler 2014, s.v. hant",問題なし
+,,hèr(e),her,her / michelher,21,è,è,,,e,heri,FALSE,"Köbler 2014, s.v. heri",
+,,kèmenâte,kemenâten,chemenatem / chemenaten / kemenaten,17,è,è,,,e,kemināta,FALSE,"Köbler 2014, s.v. kemināta",
+,,schèpfære,schepfære,ſcepfere / ſcepfære / ſcephære / ſchepfære / ſchæpfære,16,è,è,,,e,skepfen,TRUE,"Köbler 2014, s.v. skepfāri → skepfen",E.: s. skepfen > E.: germ. *skapjan
+,,ènde,ende,anende / ende / ente / zende / ſegenesende,15,è,è,,,e,endi,FALSE,"Köbler 2014, s.v. endi",E.: s. germ. *þan
+,,hèlle,helle,helle / zehelle,15,è,è,,,e,hella,FALSE,"Köbler 2014, s.v. hella",
+,,rède,rede,rede,15,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. reda",
+,,mèr(e),mer,mer,11,è,è,,,e,meri,FALSE,"Köbler 2014, s.v. meri","E.: germ. *mari-, *mariz"
+,,mèr(e),mere,mere / mære,11,è,è,,,e,meri,FALSE,"Köbler 2014, s.v. meri","E.: germ. *mari-, *mariz"
+,,danne,denne,denne,11,è,è,,,a,danne,FALSE,"Köbler 2014, s.v. danne",E.: s. germ. *þan
+,,ge-sèlle,gesellen,geſellen / zegeſellen,10,è,è,,,e,sello,FALSE,"Köbler 2014, s.v. sello",
+,,hèr(e),here,here,10,è,è,,,e,heri,FALSE,"Köbler 2014, s.v. heri",
+,,stat,stete,zeſtete / ſelbenſtete / ſtete,10,è,è,,,a,stat,FALSE,"Köbler 2014, s.v. stat",
+,,vèste,veste,ueſte / ueſten,8,è,è,,,e,festi,FALSE,"Köbler 2014, s.v. festi (1)",
+,,èdel(e),edele,edele,8,è,è,,,e,edili,FALSE,"Köbler 2014, s.v. edili (1)",問題なし
+,,ze-stète,zestete,zeſtet / zeſtete,7,è,è,,,a,stat,FALSE,"Findebuch, s.v. zestete → BMZ, s.v. stat (stf); Köbler 2014, s.v. stat","Findebuch, ""zestete"": s.u.stat f. > BMZ, ""stat"": ahd.stat > Köbler, ""stat"", E.: germ. *stadi-, *stadiz,"
+,,rèden,reden,reden,7,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,hèl(e)d,helde,helde,7,è,è,,,e,helid,FALSE,"Köbler 2014, s.v. helid* (1)",
+,,ènte,ende,ende,6,è,è,,,i,enti,FALSE,"Köbler 2014, s.v. enti (1)","E.: germ. *andja-(Ende)。前の source「Köbler 2014, s.v. enita」は別の語(enita = Ente、endi* = Stirn)。"
+,,mügen,mege,geantwrtenmege / mege,6,review,è,,,,,FALSE,"Braune 2023, § 375 Anm. 1","trehtinと同じく歴史的な説明が困難か。magのウムラウト形ならèが適当ということにはなる。語源的にはむしろmuganの幹母音の方が二次的なはず / Braune § 375 Anm. 1: バイエルンは古い a の形を保つ(Konj. megi, mege、Part. maganti)。u の形は新しい類推。"
+,,wèllen,wellest,welleſt / welliſt,6,è,è,,,,,FALSE,"Braune 2023, § 385 Anm. 3",e は *waljan のウムラウト(Braune § 384・§ 385 Anm. 3。以前は /ë/ とされた → Köbler の *weljan との食い違いの理由)。e の形は直説法複数・接続法・不定詞だけで、直説法単数は wil。 wellest は接続法 2.Sg.(直説法 2.Sg. は wilt)。
+,,èl-lènte,ellende,ellende / inellende,6,è,è,,,e,elilenti,FALSE,"Köbler 2014, s.v. elilenti","E.: germ. *aljalanda-, *aljalandaz"
+,,schènten,schenden,ſcenden / ſchenden,6,è,è,,,e,skenten,FALSE,"Köbler 2014, s.v. skenten",
+,,ge-walt,gewelte,gewalte / gewelte,5,è,è,,,a,giwalt,FALSE,"Köbler 2014, s.v. giwalt","germ. *walda-, *waldam"
+,,nèr(e)n,neren,neren,5,è,è,,,e,nerien,FALSE,"Köbler, s.v. nerien",E.: germ. *nazjan
+,,bè(zzi)st,bezziste,beſte / dazpeſte / peſte,5,è,è,,,e,bezzisto,FALSE,"Köbler 2014, s.v. bezzisto","E.: s. baz > ""baz"":E.: s. germ. *bati-, *batiz"
+,,er-kènnen,erkennen,erchennen / erkennen / rechennen,5,è,è,,,e,kennen,FALSE,"Köbler 2014, s.v. *kennen (2)",
+,,gast,geste,geſte,5,è,è,,,a,gast,FALSE,"Köbler 2014, s.v. gast",
+,,hèl(e)d,helede,helede,5,è,è,,,e,helid,FALSE,"Köbler 2014, s.v. helid* (1)",
+,,kraft,krefte,crefte,5,è,è,,,a,kraft,FALSE,"Köbler 2014, s.v. kraft",
+,,ur-stènte,urstende,urſtende,5,è,è,,,e,urstenti,FALSE,"Köbler 2014, s.v. urstenti","E.: s. ur, stantanゆえウムラウト"
+,,pflègen,pflegeten,nephleagen / pflegeten / phlegeten,4,è,è,,,e,pflegan,FALSE,"Köbler 2014, s.v. pflegan","E.: westgerm. *plegan, しかしBMZ曰く用例が稀"
+,,zwèl(i)v,zwelive,zwelfe,4,è,è,,,e,zwelif,FALSE,"Köbler 2014, s.v. zwelif",E.: germ. *twalibi
+,,wèllen,welle,welle,4,è,è,,,,,FALSE,"Braune 2023, § 385 Anm. 3",e は *waljan のウムラウト(Braune § 384・§ 385 Anm. 3。以前は /ë/ とされた → Köbler の *weljan との食い違いの理由)。e の形は直説法複数・接続法・不定詞だけで、直説法単数は wil。
+,,er-trènken,ertrenken,ertrenken / retrenchen / retrenken,4,è,è,,,e,trenken,FALSE,"Köbler 2014, s.v. trenken",
+,,ge-wènten,gewenden,gewenden,4,è,è,,,e,wenten,FALSE,"Köbler 2014, s.v. wenten",
+,,hèr(e)n,herten,herten,4,è,è,,,e,heriōn,FALSE,"Köbler 2014, s.v. heriōn",
+,,kraft,kreften,chraften / chreften / creften,4,è,è,,,a,kraft,FALSE,"Köbler 2014, s.v. kraft",
+,,lègen/vür(e)>+,legen,uoͮrlegen / uurlegen,4,è,è,,,e,leggen,FALSE,"Köbler 2014, s.v. leggen",問題なし
+,,nètze,netzen,nezzen,4,è,è,,,e,nezzi,FALSE,"Köbler 2014, s.v. nezzi",
+,,bèzzer,bezzer,bezzer,4,è,è,,,e,bezziro,FALSE,"Köbler 2014, s.v. bezziro",問題なし
+,,Liut-hèr,Liuther,Luther / Luͦther / luther,4,è,è,,,e,heri,FALSE,"Förstemann Bd. 1, s.v. Leudocharius (LEUDI) → HARJA; Köbler 2014, s.v. heri","【Förstemann、2026-11-20 コーデがスキャンで確認】Leudocharius. 6.「Liuther P. XXI öfters」など(Sp. 1043f.)。HARJA「Zu ahd. hari heer, volk」(Sp. 760)、一覧に Liuthari 6(Sp. 762)。"
+,,ane-gènge,anegenge,anegenge / angenge,3,è,è,,,e,anagengi,FALSE,"Köbler 2014, s.v. anagengi","E.: s. ana, gangan"
+,,er-gètzen,ergetzen,ergezzen / ergezzæn / regezzen,3,è,è,,,,,TRUE,"EWA, s.v. irgezzen",Kausativ-bildung zu irgezzan (s. d.).; causativeはo-階梯+-ye語幹を取るためゲルマン語としては*aが再建されるはず。するとウムラウトで合っているが、Brauneなどで裏が取れるとなおよい
+,,ge-bènte,gebende,gebende,3,è,è,,,e,gibenti,FALSE,"Köbler, s.v. gibenti","E.: s. gi, bintan, bant"
+,,mügen,megen,megen,3,review,è,,,,,FALSE,"Braune 2023, § 375 Anm. 1","trehtinと同じく歴史的な説明が困難か。magのウムラウト形ならèが適当ということにはなる。語源的にはむしろmuganの幹母音の方が二次的なはず / Braune § 375 Anm. 1: バイエルンは古い a の形を保つ(Konj. megi, mege、Part. maganti)。u の形は新しい類推。"
+,,nènnen,genennet,genennet,3,è,è,,,e,nemnen,FALSE,"Köbler, s.v. nemnen*",E.: germ. *namnjan
+,,wèl(e)n/ûz>+,welen,uzwellen / wellen,3,è,è,,,e,wellen,FALSE,"Köbler 2014, s.v. wellen* (2)","E.: germ. *waljan, ”wellen*”「選ぶ」の意味の方。"
+,,wider-rèden,widerreden,wederreden / widerreden,3,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,wèllen,wellen,wellen,3,è,è,,,,,FALSE,"Braune 2023, § 385 Anm. 3",e は *waljan のウムラウト(Braune § 384・§ 385 Anm. 3。以前は /ë/ とされた → Köbler の *weljan との食い違いの理由)。e の形は直説法複数・接続法・不定詞だけで、直説法単数は wil。
+,,bètte,bette,bette / pette,3,è,è,,,e,betti,FALSE,"Köbler 2014, s.v. betti",
+,,brènnen,brennen,brennen / brinnen,3,è,è,,,e,brennen,FALSE,"Köbler 2014, s.v. brennen",
+,,èdel(e),edelen,edele / edelen,3,è,è,,,e,edili,FALSE,"Köbler 2014, s.v. edili (1)",問題なし
+,,èllen(t),ellen,ellem / ellen,3,è,è,,,e,ellan,FALSE,"Köbler 2014, s.v. ellan",
+,,èngel,engel,engel,3,è,è,,,e,engil,FALSE,"Köbler 2014, s.v. engil (1)",問題なし
+,,er-kènnen,erkenne,erkenne,3,è,è,,,e,kennen,FALSE,"Köbler 2014, s.v. *kennen (2)",
+,,er-trènken,ertrenket,retrenchet,3,è,è,,,e,trenken,FALSE,"Köbler 2014, s.v. trenken",
+,,grunt-vèste,gruntveste,gruntfeſte / gruntueſte,3,è,è,,,e,festi,FALSE,"Köbler 2014, s.v. festi (1)",問題なし
+,,sènten,gesendet,geſendet,3,è,è,,,e,senten,FALSE,"Köbler 2014, s.v. senten",
+,,sènten,senden,ſenden / ſenden|,3,è,è,,,e,senten,FALSE,"Köbler 2014, s.v. senten",
+,,swèr(e)n,sweren,ſweren,3,è,è,,,e,swerien,FALSE,"Köbler 2014, s.v. swerien",問題なし
+,,twèllen,twellen,tvvellen / twellen,3,è,è,,,e,twellen,FALSE,"Köbler 2014, s.v. twellen",
+,,un-krèftig,unkreftic,uncreftic / uncreftich,3,è,è,,,e,kreftīg,FALSE,"Köbler 2014, s.v. kreftīg",問題なし
+,,ver-hèngen,verhenge,uerhenge,3,è,è,,,e,hengen,FALSE,"Köbler 2014, s.v. hengen (1)",問題なし
+,,ver-hèngen,verhengen,uerhengen,3,è,è,,,e,hengen,FALSE,"Köbler 2014, s.v. hengen (1)",問題なし
+,,ver-sètzen,versetzen,uerſezzen,3,è,è,,,e,sezzen,FALSE,"Köbler 2014, s.v. sezzen",
+,,er-lèdigen,erlediget,erledegot / erledigot,2,è,è,,,e,ledigōn,FALSE,"Köbler 2014, s.v. ledigōn; EWA, s.v. ledigōn; Braune 2023, § 29 Anm. 1","Köbler, ""ledigōn"": Hw.: vgl. as. lethigōn* > Köbler, Gerhard, Altsächsisches Wörterbuch, (5. Auflage)　2014(https://www.koeblergerhard.de/aswbhinw.html), lethigōnを引くと E.: ?とあり、結局不明。共時的な観察からiが後続していて前がeならそれはウムラウトである、という仮説に基づくレンマ形か。しかしEWAでは""Das Verb hat nur in wenigen germ. Sprachen
+Entsprechungen: mndd. leddigen, lēdegen,
+-igen sw.v. ‚frei machen, befreien, leer ma-
+chen, auslösen, freilassen‘; frühmndl. le-
+dighen sw.v. ‚freikaufen, einlösen‘ (a. 1248–
+1271), mndl. ledigen, ledegen sw.v. ‚ein-
+lösen, befreien, räumen‘, nndl. legen ‚leer
+machen, leeren‘; afries. lethigia, lethogia
+sw.v. II ‚befreien, erlösen, auslösen‘, nwest-
+fries. leegje ‚leeren, entleeren‘: < westgerm.
+*lidgōi̯e/a- < urgerm. *liđōi̯e/a- ‚ledig
+machen‘.""とあり、この語源が正しければèはおかしいということになる。(https://ewa.saw-leipzig.de/articles/89530/de#146830 ) / Braune § 29 Anm. 1: ë が後から i の前に来ると上がってウムラウトの e と合流(例 ledīg ‚ledig'、Kranzmayer 1956: 26 ff. も)。EWA の *liđ-(下がった *i → ë)と整合し、mhd. では è。主ラベルは ReM どおり è。"
+,,pflègen,pflegete,phlegete,2,è,è,,,e,pflegan,FALSE,"Köbler 2014, s.v. pflegan",
+,,er-nèr(e)n,erneren,erneren,2,è,è,,,e,nerien,FALSE,"BMZ, s.v. ner (swv.); Köbler, s.v. nerien","BMZ: ahd. nerjan, Köblerではnerienか, E.: germ. *nazjan"
+,,er-wèl(e)n,erwelten,eruvelten,2,è,è,,,e,wellen,FALSE,"BMZ, s.v. erwel → wel; Köbler, s.v. wellen","""wel"": ahd. welju > Köbler, wellen(2) か.E.: germ. *waljan"
+,,er-wèr(e)n,erwern,erwern,2,è,è,,,e,werien,FALSE,"BMZ, s.v. wer; Köbler, s.v. werien*",E.: germ. *warjan
+,,ge-rèden,gereden,gereden,2,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,hèben,heben,heuen,2,è,è,,,e,heffen,FALSE,"Köbler 2014, s.v. heffen",E.: germ. *hafjan
+,,mügen,mehte,mæhte,2,review,è,,,,,TRUE,"Braune 2023, § 375",trehtinと同じく歴史的な説明が困難か。magのウムラウト形ならèが適当ということにはなる。語源的にはむしろmuganの幹母音の方が二次的なはず / 〔過去形のウムラウト。ht の前なので二次ウムラウトか。要確認〕~ 活用形を確認(人称・数・時制・法)
+,,twèl(e)n,twelten,entwelten,2,è,è,,,e,twellen,FALSE,"Köbler 2014, s.v. twellen",E.: germ. *dwaljan
+,,wèllen,wellent,wellent,2,è,è,,,,,FALSE,"Braune 2023, § 385 Anm. 3",e は *waljan のウムラウト(Braune § 384・§ 385 Anm. 3。以前は /ë/ とされた → Köbler の *weljan との食い違いの理由)。e の形は直説法複数・接続法・不定詞だけで、直説法単数は wil。
+,,wèr(e),were,wære / zewære,2,è,è,,,e,werien,FALSE,"BMZ, s.v. wer5-2; Köbler 2014, s.v. werī → werien",E.: germ. *warjan
+,,be-dènken,bedenken,bedenchen / bedenken,2,è,è,,,e,denken,FALSE,"Köbler 2014, s.v. denken",
+,,ènde,enden,enden,2,è,è,,,e,endi,FALSE,"Köbler 2014, s.v. endi",E.: s. germ. *þan
+,,er-kènnen,erkennet,erchennet / rechennet,2,è,è,,,e,kennen,FALSE,"Köbler 2014, s.v. *kennen (2)",
+,,er-wènten,erwenden,erwenden,2,è,è,,,e,wenten,FALSE,"Köbler 2014, s.v. wenten",
+,,èsel,esele,eſele,2,è,è,,,e,esil,FALSE,"Köbler 2014, s.v. esil",
+,,ge-dènken,gedenken,gedenken,2,è,è,,,e,denken,FALSE,"Köbler 2014, s.v. denken",
+,,ge-schènten,geschente,geſcante,2,è,è,,,e,skenten,FALSE,"Köbler 2014, s.v. skenten",
+,,hèm(e)de,hemede,hemede,2,è,è,,,e,hemidi,FALSE,"Köbler 2014, s.v. hemidi",
+,,kèbes(e),kebese,kebeſe / zekebeſe,2,è,è,,,e,kebis,FALSE,"Köbler 2014, s.v. kebis",
+,,mèzzer,mezzer,mezzer,2,è,è,,,e,mezzir,FALSE,"Köbler 2014, s.v. mezzir",Köbler のチェックのアップデートで対応済み
+,,rèste,reste,reſte,2,è,è,,,e,resta,FALSE,"Köbler 2014, s.v. resta* (1)",問題なし
+,,sètzen,setzen,ſezen / ſezzen,2,è,è,,,e,sezzen,FALSE,"Köbler 2014, s.v. sezzen",
+,,ver-brènnen,verbrennen,uerbrennen,2,è,è,,,e,brennen,FALSE,"Köbler 2014, s.v. brennen",
+,,ver-sènten,versenden,uerſenden / uerſenten,2,è,è,,,e,senten,FALSE,"Köbler 2014, s.v. senten",
+,,ver-sènken,versenket,uerſenchet,2,è,è,,,e,senken,FALSE,"Köbler 2014, s.v. senken",
+,,vrèm(e)de,vremede,fremede / fromede,2,è,è,,,e,fremidi,FALSE,"Köbler 2014, s.v. fremidi",
+,,wènten,gewendet,gewendet,2,è,è,,,e,wenten,FALSE,"Köbler 2014, s.v. wenten",
+,,wènten,wenden,wenden,2,è,è,,,e,wenten,FALSE,"Köbler 2014, s.v. wenten",
+,,nôt-vèste,nôtveste,notueſte,2,è,è,,,e,festi,FALSE,"Köbler 2014, s.v. festi (1)",問題なし
+,,ènge,enge,enge,2,è,è,,,e,engi,FALSE,"Köbler 2014, s.v. engi",問題なし
+,,be-hènte,behende,behanden,1,è,è,,,,,FALSE,"BMZ, s.v. behende (adv.)","""adv. bei der hand. er vie si behende Genes. fundgr. 35,29."", 意味からするとhandが構成要素にあるため、ウムラウトで問題ない"
+,,be-schèrunge,bescherunge,becerunge,1,è,è,,,e,skerien,FALSE,"Köbler 2014, s.v. biskerien → skerien","E.: s. bi, skerien > ""skerien"", E.: germ. *skarjan"
+,,ge-zèl(e)n,gezelen,gezellen,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. gizellen → zellen","E.: s. gi, zellen > ""zellen"", E.: germ. *taljan"
+,,lèdigen,ledigen,ledigen,1,è,è,,,e,ledigōn,FALSE,"Köbler 2014, s.v. ledigōn; EWA, s.v. ledigōn; Braune 2023, § 29 Anm. 1","Köbler, ""ledigōn"": Hw.: vgl. as. lethigōn* > Köbler, Gerhard, Altsächsisches Wörterbuch, (5. Auflage) 2014(https://www.koeblergerhard.de/aswbhinw.html), lethigōnを引くと E.: ?とあり、結局不明。共時的な観察からiが後続していて前がeならそれはウムラウトである、という仮説に基づくレンマ形か。しかしEWAでは""Das Verb hat nur in wenigen germ. Sprachen
+Entsprechungen: mndd. leddigen, lēdegen,
+-igen sw.v. ‚frei machen, befreien, leer ma-
+chen, auslösen, freilassen‘; frühmndl. le-
+dighen sw.v. ‚freikaufen, einlösen‘ (a. 1248–
+1271), mndl. ledigen, ledegen sw.v. ‚ein-
+lösen, befreien, räumen‘, nndl. legen ‚leer
+machen, leeren‘; afries. lethigia, lethogia
+sw.v. II ‚befreien, erlösen, auslösen‘, nwest-
+fries. leegje ‚leeren, entleeren‘: < westgerm.
+*lidgōi̯e/a- < urgerm. *liđōi̯e/a- ‚ledig
+machen‘.""とあり、この語源が正しければèはおかしいということになる。(https://ewa.saw-leipzig.de/articles/89530/de#146830 ) / Braune § 29 Anm. 1: ë が後から i の前に来ると上がってウムラウトの e と合流(例 ledīg ‚ledig'、Kranzmayer 1956: 26 ff. も)。EWA の *liđ-(下がった *i → ë)と整合し、mhd. では è。主ラベルは ReM どおり è。"
+,,stète,stete,ſtete,1,è,è,,,,,FALSE,"DWDS, s.v. Statt","mhd. steteの直接的な語源についての言及は見つからず。Stätte f. ‘Stelle, Ort’ (16. Jh.), frühnhd. stete ‘Schießplatz’ (15. Jh.), vgl. mnd. schērstēde ‘Haus, in dem Schafe geschoren werden’, aus den flektierten Kasus (Genitiv bzw. Dativ) von mhd. stat (s. oben) hervorgegangen"
+,,über-sètze,übersetzen,uberſezzen,1,è,è,,,,,FALSE,"Lexer, s.v. über-setze",意味からすると恐らくüber-setzenと語源を同じくする
+,,prèdigen,geprediget,gebredigot,1,è,è,,,e,predigōn,FALSE,"Köbler 2014, s.v. predigōn","E.: s. lat. praedicāre, lat. -ae- はどう反映されるのか調査。"
+,,Brèsburg,Bresburc,breſburch,1,è,è,,,,,FALSE,"Förstemann Bd. 2/2, s.v. Preslawaspurch","人名・地名辞典だと現在の地名と対応が取れずらい。研究書などを参照すべきか 【Förstemann、2026-11-20 コーデがスキャンで確認】°Preslawaspurch. 11. Presburg。Brezisburg、Bresburc P. V, 126 など。「Aus der ersten der mitgeteilten formen geht hervor, dass in dem ersten teile der slavische p-n. Brezizlaus steckt.」(Sp. 496)→ 第1要素はスラヴ語の人名なので、対象外にする案(e_origin はまだ変えていない)。"
+,,èselære,eselære,eſelere,1,è,è,,,e,esil,FALSE,"Köbler, s.v. esil","E.: germ. *asilu-, *asiluz"
+,,ge-hènte,gehende,gehende,1,è,è,,,,,FALSE,"BMZ, s.v. gehende","adj. bei der hand, bereit., 意味からするとhantから派生。曲用に伴う第一次ウムラウト"
+,,kèrrîne,kerrîne,,1,è,è,,,,,FALSE,"BMZ, s.v. KERRÎNE","stf. vierzigtägiges fasten. mlat. quarrena, carrena, carina"
+,,be-schèr(e)n,beschert,beſcert,1,è,è,,,e,skerien,FALSE,"Köbler 2014, s.v. biskerien → skerien",E.: germ. *skarjan
+,,ènte,enden,enden,1,è,è,,,i,enti,FALSE,"Köbler 2014, s.v. enti (1)","E.: germ. *anþja-, *anþjam / E.: germ. *andja-(Ende)。前の source「Köbler 2014, s.v. endi*」は別の語(enita = Ente、endi* = Stirn)。"
+,,er-wèl(e)n,erwelte,erwelte,1,è,è,,,e,wellen,FALSE,"Köbler 2014, s.v. irwellen → wellen* (2)",E.: *waljan
+,,er-wèl(e)n/ûz>+,erwelten,erwelten,1,è,è,,,e,wellen,FALSE,"Köbler 2014, s.v. irwellen → wellen* (2)",E.: *waljan
+,,er-wèr(e)n,erweren,erweren,1,è,è,,,e,werien,FALSE,"BMZ, s.v. wer; Köbler, s.v. werien*",E.: germ. *warjan
+,,ëte(s)-wènne,eteswenne,etewene,1,è,è,,,e,eddeswanne,FALSE,"Köbler 2014, s.v. eddeswanne*",
+,,ge-drènge,gedrenge,gedrenge,1,è,è,,,i,dringōn,FALSE,"Köbler, s.v. gidrengi → dringōn","gidrengi: E.: s. gi, dringan, drangōn; dringōn: E.: s. germ. *þrangjan、denominativeならこれで合っている（dringanだとE.: germ. *þrenhanだが、このeはiに上昇するはず）"
+,,ge-nènnen,genennen,genennen,1,è,è,,,e,nemnen,FALSE,"Köbler, s.v. nemnen*",E.: germ. *namnjan
+,,ge-rèden,gerede,gerede,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,ge-rèden,geredeten,geredeten,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,ge-sèllen,gesellent,geſellent,1,è,è,,,e,sellen,FALSE,"Köbler 2014, s.v. sellen",
+,,ge-sèllen,gesellet,ingeſellet,1,è,è,,,e,sellen,FALSE,"Köbler 2014, s.v. sellen",
+,,mèn(ni)sche,mennische,menniſke,1,è,è,,,e,mennisko,FALSE,"Köbler 2014, s.v. mennisko",
+,,mügen,megende,megende,1,review,è,,,,,FALSE,"Braune 2023, § 375 Anm. 1","Braune § 375 Anm. 1: バイエルンは古い a の形を保つ(Konj. megi, mege、Part. maganti)。u の形は新しい類推。"
+,,nènnen,nennen,NENNEN,1,è,è,,,e,nemnen,FALSE,"Köbler, s.v. nemnen*",E.: germ. *namnjan
+,,nènnen,nennent,nennent,1,è,è,,,e,nemnen,FALSE,"Köbler, s.v. nemnen*",E.: germ. *namnjan
+,,nènnen,nennest,nenneſt,1,è,è,,,e,nemnen,FALSE,"Köbler, s.v. nemnen*",E.: germ. *namnjan
+,,nènnen/vor(e)>+,nennes,nenneſ|,1,è,è,,,e,nemnen,FALSE,"Köbler, s.v. nemnen*",E.: germ. *namnjan
+,,nèr(e)n,nerte,nerte,1,è,è,,,e,nerien,FALSE,"Köbler, s.v. nerien",E.: germ. *nazjan
+,,nèr(e)n,nerten,nerten,1,è,è,,,e,nerien,FALSE,"Köbler, s.v. nerien",E.: germ. *nazjan
+,,pfènning,pfenninc,pfenninch,1,è,è,,,e,pfending,FALSE,"Köbler, s.v. pfending",E.: s. wgerm. *panninga-
+,,rèden,redene,zeredene,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,rèden,redete,redete,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,rèden,redeten,redeten,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,sègene,segene,ſegene,1,è,è,,,e,segina,FALSE,"Köbler 2014, s.v. segina",E.: germ. *seginaとあるが、借用でlat.-gr. sagēnaであり、元の語がaを持つのでウムラウトとみなされているか
+,,sèl(e)de,selede,ſelede,1,è,è,,,e,selida,FALSE,"Köbler 2014, s.v. selida",E.: germ. *saliþwō
+,,sèl(e)de,seleden,ſeleden,1,è,è,,,e,selida,FALSE,"Köbler 2014, s.v. selida",E.: germ. *saliþwō
+,,twèl(e)n,twelte,netvêlte,1,è,è,,,e,twellen,FALSE,"Köbler 2014, s.v. twellen",E.: germ. *dwaljan
+,,über-rèden,überreden,,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,über-rèden,überredete,uberredete,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,ver-trèten,vertreten,uertretten,1,è,è,,,e,tretten,FALSE,"Köbler 2014, s.v. tretten*",弱変化。E.: germ. *tradjan
+,,ver-trèten,vertretet,uertretet,1,è,è,,,e,tretan,FALSE,"Köbler 2014, s.v. tretan",弱変化。E.: germ. *tradjan
+,,ver-zèl(e)n,verzelen,uorzellen,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. zellen",E.: germ. *taljan
+,,wèllen,welten,welten,1,è,è,,,,,FALSE,"BMZ, s.v. welle1; ","swv. rolle, wälze (transitiv). prät. walte., 過去形のRückumlautは現在形がウムラウトであることを示す。"
+,,wèllen/ûz>+,wellen,wellen,1,è,è,,,,,FALSE,"BMZ, s.v. welle1; ","swv. rolle, wälze (transitiv). prät. walte., 過去形のRückumlautは現在形がウムラウトであることを示す。"
+,,wèr(e)n,werten,werten,1,è,è,,,e,werien,FALSE,"Köbler, s.v. werien*",E.: germ. *warjan
+,,zand,zende,zende,1,è,è,,,a,zan,FALSE,"Köbler 2014, s.v. zan","E.: germ. *tanþs, MWBからBMZへのリンクは他の単語に繋がっているので注意"
+,,zèl(e)n,zele,zelle,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. gizellen → zellen","E.: s. gi, zellen > ""zellen"", E.: germ. *taljan"
+,,zèl(e)n,zelen,cellen,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. gizellen → zellen","E.: s. gi, zellen > ""zellen"", E.: germ. *taljan"
+,,zèl(e)n,zelet,cellet,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. gizellen → zellen","E.: s. gi, zellen > ""zellen"", E.: germ. *taljan"
+,,zèl(e)n,zellen,zellen,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. gizellen → zellen","E.: s. gi, zellen > ""zellen"", E.: germ. *taljan"
+,,zèl(e)n,zelt,zelt,1,è,è,,,e,zellen,FALSE,"Köbler 2014, s.v. gizellen → zellen","E.: s. gi, zellen > ""zellen"", E.: germ. *taljan"
+,,er-rèden,erredeten,erredeten,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. redōn → reda","Köbler ""redōn"", E.: s. reda > E.: germ. *raþjō(source は前は redan。redōn に直す案)"
+,,ast,este,eſt,1,è,è,,,a,ast,FALSE,"Köbler 2014, s.v. ast",
+,,be-hèr(e)n,beherte,beherte,1,è,è,,,e,heriōn,FALSE,"Köbler 2014, s.v. heriōn",
+,,be-kèbesen,bekebeset,bekebeſot,1,è,è,,,e,kebis,FALSE,"Köbler 2014, s.v. kebis*",E.: s. germ. *kabisjō
+,,be-sènten,besenten,beſanten,1,è,è,,,e,senten,FALSE,"Köbler 2014, s.v. senten",
+,,be-sètzen,besetzeten,beſazeten,1,è,è,,,e,sezzen,FALSE,"Köbler 2014, s.v. sezzen",
+,,bèzzerunge,bezzerunge,bezzerunge,1,è,è,,,e,bezzirunga,FALSE,"Köbler 2014, s.v. bezzirunga",
+,,bè(zzi)st,bezzisten,peſten,1,è,è,,,e,bezzisto,FALSE,"Köbler 2014, s.v. bezzisto",
+,,dènken,denket,denchet,1,è,è,,,e,denken,FALSE,"Köbler 2014, s.v. denken",
+,,doner-slag,donerslege,tonreſlege,1,è,è,,,a,slag,FALSE,"Köbler 2014, s.v. slag",
+,,èdeling,edelinge,edelinge,1,è,è,,,e,ediling,FALSE,"Köbler 2014, s.v. ediling",
+,,ège,ege,ege,1,è,è,,,e,egī,FALSE,"Köbler 2014, s.v. egī",
+,,èllen(t),ellent,ellen,1,è,è,,,e,ellan,FALSE,"Köbler 2014, s.v. ellan",
+,,èngel,engele,engele,1,è,è,,,e,engil,FALSE,"Köbler 2014, s.v. engil (1)",問題なし
+,,ent-vrèmden,entvremden,emfromeden,1,è,è,,,e,fremidōn,FALSE,"Köbler 2014, s.v. fremidōn",
+,,er-dènken,erdenken,erdenken,1,è,è,,,e,denken,FALSE,"Köbler 2014, s.v. denken",
+,,er-kènnen,erkennes,erkenneſ,1,è,è,,,e,kennen,FALSE,"Köbler 2014, s.v. *kennen (2)",
+,,er-kènnen,erkennest,,1,è,è,,,e,kennen,FALSE,"Köbler 2014, s.v. *kennen (2)",
+,,er-rècken,errecken,erreken,1,è,è,,,e,rekken,FALSE,"Köbler 2014, s.v. rekken",
+,,er-trènken,ertrenkte,retrancte,1,è,è,,,e,trenken,FALSE,"Köbler 2014, s.v. trenken",
+,,ge-schaft,geschefte,geſcefte,1,è,è,,,a,skaft,FALSE,"Köbler 2014, s.v. skaft* (1)",問題なし（いずれにせよè）
+,,ge-schènten,geschenden,geſcenden,1,è,è,,,e,skenten,FALSE,"Köbler 2014, s.v. skenten",
+,,ge-schènten,geschenten,geſceden,1,è,è,,,e,skenten,FALSE,"Köbler 2014, s.v. skenten",
+,,ge-schèpfen,geschepfen,geſcaffen,1,è,è,,,e,skepfen,FALSE,"Köbler 2014, s.v. skepfen",
+,,ge-sèlle,geselle,geſelle,1,è,è,,,e,sello,FALSE,"Köbler 2014, s.v. sello",
+,,ge-sètzen,gesetzen,geſezzen,1,è,è,,,e,sezzen,FALSE,"Köbler 2014, s.v. sezzen",
+,,ge-stèllen,gestellest,geſtelleſt,1,è,è,,,e,stellen,FALSE,"Köbler 2014, s.v. stellen",
+,,ge-trègede,getregede,getregede,1,è,è,,,e,gitregidi,FALSE,"Köbler 2014, s.v. gitregidi*",問題なし
+,,ge-vallen,gevellet,geuallet,1,è,è,,,a,fallan,FALSE,"Köbler 2014, s.v. fallan",
+,,ge-vèlle,gevelle,geuelle,1,è,è,,,a,fallī?,FALSE,"Köbler 2014, s.v. *fallī?",問題なし
+,,ge-wènken,gewenken,gewenken,1,è,è,,,e,wenken,FALSE,"Köbler 2014, s.v. wenken",
+,,glèsîn,glesîne,gleſine,1,è,è,,,e,glesīn,FALSE,"Köbler 2014, s.v. glesīn",問題なし
+,,hèften,hefte,hefte,1,è,è,,,e,heften,FALSE,"Köbler 2014, s.v. heften",
+,,hèlle,hellen,hellen,1,è,è,,,e,hella,FALSE,"Köbler 2014, s.v. hella",
+,,hèl(e)d,helt,helt,1,è,è,,,e,helid,FALSE,"Köbler 2014, s.v. helid* (1)",
+,,hèngen,henge,henge,1,è,è,,,e,hengen,FALSE,"Köbler 2014, s.v. hengen (1)","問題なし（いずれにせよè, hangjanだとウムラウトで説明可能）"
+,,hèngen,hengen,hengen,1,è,è,,,e,hengen,FALSE,"Köbler 2014, s.v. hengen (1)","問題なし（いずれにせよè, hangjanだとウムラウトで説明可能）"
+,,hèr(e)-ge-sèlle,hergesellen,hergeſellen,1,è,è,,,e,sello,FALSE,"Köbler 2014, s.v. sello",
+,,hèr(e)n,heren,heren,1,è,è,,,e,heriōn,FALSE,"Köbler 2014, s.v. heriōn",
+,,kèbeseling,kebeselinc,kebſelinc,1,è,è,,,e,kebisling,FALSE,"Köbler 2014, s.v. kebisling",問題なし
+,,kèbeseling,kebeselinge,kebeſelinge,1,è,è,,,e,kebisling,FALSE,"Köbler 2014, s.v. kebisling",問題なし
+,,kèbesen,kebesen,kebeſen,1,è,è,,,e,kebisōn,FALSE,"Köbler 2014, s.v. kebisōn",問題なし
+,,kèmenâte,kemenâte,chemenate,1,è,è,,,e,kemināta,FALSE,"Köbler 2014, s.v. kemināta",
+,,krèftig,kreftic,creftic,1,è,è,,,e,kreftīg,FALSE,"Köbler 2014, s.v. kreftīg",問題なし
+,,lègen,legete,legete,1,è,è,,,e,leggen,FALSE,"Köbler 2014, s.v. leggen",問題なし
+,,lègen/ane>+,legete,legete,1,è,è,,,e,leggen,FALSE,"Köbler 2014, s.v. leggen",問題なし
+,,lègen/ûf>.+,legen,legen,1,è,è,,,e,leggen,FALSE,"Köbler 2014, s.v. leggen",問題なし
+,,lènten,gelendet,gelendet,1,è,è,,,e,lenten,FALSE,"Köbler 2014, s.v. lenten",問題なし
+,,lètzen,geletzet,gelezzet,1,è,è,,,e,lezzen,FALSE,"Köbler 2014, s.v. lezzen",
+,,misse-wènte,missewende,míſſewende,1,è,è,,,e,wentī,FALSE,"Köbler 2014, s.v. wentī* (1)",問題なし
+,,rècke,recke,rekke,1,è,è,,,e,rekko,FALSE,"Köbler 2014, s.v. rekko* (1)",
+,,rècken,recken,reken,1,è,è,,,e,rekken,FALSE,"Köbler 2014, s.v. rekken",
+,,rèdenære,redenære,redenære,1,è,è,,,e,redināri,FALSE,"Köbler 2014, s.v. redināri",問題なし
+,,schaft,schefte,ſchephte,1,è,è,,,a,skaft,FALSE,"Köbler 2014, s.v. skaft* (1)",
+,,schènten,geschendet,geſcendet,1,è,è,,,e,skenten,FALSE,"Köbler 2014, s.v. skenten",
+,,schènten,schenten,ſceden,1,è,è,,,e,skenten,FALSE,"Köbler 2014, s.v. skenten",
+,,schènke,schenke,ſchenke,1,è,è,,,e,skenko,FALSE,"Köbler 2014, s.v. skenko",問題なし
+,,schènken,schenken,ſkenchen,1,è,è,,,e,skenken,FALSE,"Köbler 2014, s.v. skenken",
+,,sènten,sende,enſende,1,è,è,,,e,senten,FALSE,"Köbler 2014, s.v. senten",
+,,sènten/ûz>+,sendet,ſendet,1,è,è,,,e,senten,FALSE,"Köbler 2014, s.v. senten",
+,,stèllen,stelle,ſtelle,1,è,è,,,e,stellen,FALSE,"Köbler 2014, s.v. stellen",
+,,stèllen,stellet,ſtellet,1,è,è,,,e,stellen,FALSE,"Köbler 2014, s.v. stellen",
+,,stèllen/vür(e)>+,gestellet,,1,è,è,,,e,stellen,FALSE,"Köbler 2014, s.v. stellen",
+,,strècken/nider(e)>.+,strecken,ſtrechen,1,è,è,,,e,strekken,FALSE,"Köbler 2014, s.v. strekken",
+,,twèllen,twellest,entwelleſt,1,è,è,,,e,twellen,FALSE,"Köbler 2014, s.v. twellen",
+,,ver-brènnen,verbrente,uerbrante,1,è,è,,,e,brennen,FALSE,"Köbler 2014, s.v. brennen",
+,,ver-dècken,verdecken,uerdechen,1,è,è,,,e,dekken,FALSE,"Köbler 2014, s.v. dekken",
+,,ver-ènten,verendet,uerendet,1,è,è,,,ō,entōn,FALSE,"Köbler 2014, s.v. entōn",問題なし
+,,ver-hèngen,verhengete,uerhancte,1,è,è,,,e,hengen,FALSE,"Köbler 2014, s.v. hengen (1)",問題なし
+,,ver-hèngen,verhengte,uerhancte,1,è,è,,,e,hengen,FALSE,"Köbler 2014, s.v. hengen (1)",問題なし
+,,ver-hèr(e)n,verherte,uerherte,1,è,è,,,e,heriōn,FALSE,"Köbler 2014, s.v. heriōn",
+,,vèr(e)n,verten,uerten,1,è,è,,,i,ferien,FALSE,"Köbler 2014, s.v. ferien",
+,,ver-sèllen,versellen,uerſellen,1,è,è,,,e,sellen,FALSE,"Köbler 2014, s.v. sellen",
+,,ver-sènken,versenken,uerſenken,1,è,è,,,e,senken,FALSE,"Köbler 2014, s.v. senken",
+,,ver-wènten,verwenden,uerwenden,1,è,è,,,e,wenten,FALSE,"Köbler 2014, s.v. wenten",
+,,ver-wènten,verwenten,uerweden,1,è,è,,,e,wenten,FALSE,"Köbler 2014, s.v. wenten",
+,,vèste,vesten,ueſten,1,è,è,,,e,festi,FALSE,"Köbler 2014, s.v. festi (1)",
+,,vèst(en)en,vesten,zeueſten,1,è,è,,,e,festen,FALSE,"Köbler 2014, s.v. festen",問題なし
+,,wallen,wellet,wellet,1,è,è,,,a,wallan,FALSE,"Köbler 2014, s.v. wallan",
+,,want,wende,wende,1,è,è,,,a,want,FALSE,"Köbler 2014, s.v. want (1)",
+,,wèss(e),wessen,wæſſen,1,è,è,,,e,wessi,TRUE,"Köbler 2014, s.v. wessi",問題なし
+,,wènte,wende,wende,1,è,è,,,e,wentī,FALSE,"Köbler 2014, s.v. wentī* (1)",問題なし
+,,wètte,wette,wette,1,è,è,,,e,wetti,FALSE,"Köbler 2014, s.v. wetti",
+,,wîg-wèr(e),wîcwere,wichwere,1,è,è,,,e,werien,FALSE,"Köbler 2014, s.v. wer (5) → werī* → werien",意味から引き直した
+,,wider-rède,widerrede,,1,è,è,,,e,reda,FALSE,"Köbler 2014, s.v. reda",
+,,wîn-bèr(e),wînbere,winpere,1,è,è,,,e,beri,FALSE,"Köbler 2014, s.v. beri (2)",
+,,Liut-hèr,Liuthere,Luthere,1,è,è,,,e,heri,FALSE,"Förstemann Bd. 1, s.v. Leudocharius (LEUDI) → HARJA; Köbler 2014, s.v. heri","【Förstemann、2026-11-20 コーデがスキャンで確認】Leudocharius. 6.「Liuther P. XXI öfters」など(Sp. 1043f.)。HARJA「Zu ahd. hari heer, volk」(Sp. 760)、一覧に Liuthari 6(Sp. 762)。"
+,,Liut-hèr,Liutheren,Luhtheren,1,è,è,,,e,heri,FALSE,"Förstemann Bd. 1, s.v. Leudocharius (LEUDI) → HARJA; Köbler 2014, s.v. heri","【Förstemann、2026-11-20 コーデがスキャンで確認】Leudocharius. 6.「Liuther P. XXI öfters」など(Sp. 1043f.)。HARJA「Zu ahd. hari heer, volk」(Sp. 760)、一覧に Liuthari 6(Sp. 762)。"
+,,Règenolt,Regenolten,Regenolden,1,è,è,,,,,FALSE,"Förstemann Bd. 1, s.v. RAGAN → Raginald",人名・地名辞典だと現在の地名と対応が取れずらい。研究書などを参照すべきか 【Förstemann、2026-11-20 コーデがスキャンで確認】RAGAN「Am nächsten steht hier das got. ragin consilium」、MAGAN と同じく「umlaut des ersten und schwanken des zweiten vocals」(Sp. 1221)。Raginald. 6.「Regenold P. IX öfters; MG. l. c. III 24」、Renegolt「für Regenolt?」(Sp. 1237f.)。
+,,Ruod-hèr,Ruodher,Ruͦcher,1,è,è,,,e,heri,FALSE,"Förstemann Bd. 1, s.v. Hrodhari (HROTHI) → HARJA; Köbler 2014, s.v. heri","【Förstemann、2026-11-20 コーデがスキャンで確認】Hrodhari. 7. Rotharis など(Sp. 904f.)。HARJA「Zu ahd. hari heer, volk」(Sp. 760)、一覧に Hrodhari 7(Sp. 761)。"
+,,Tène,Tene,tene,1,è,è,,,,,FALSE,"Förstemann Bd. 1, s.v. DANA",人名・地名辞典だと現在の地名と対応が取れずらい。研究書などを参照すべきか 【Förstemann、2026-11-20 コーデがスキャンで確認】DANA「Teilweise wol zum namen der Dänen」(Sp. 400)。人名で Dan- と Ten- が並ぶ(Dano … Teno、Danila … Tenil、Sp. 401)= a のウムラウトの形。民族名そのものの項は Bd. II(未複写)。

@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+
+# 辞書(MWB・BMZ・Lexer)の項目のキャッシュ: 第三者の辞書の本文なので公開しない(手順3 --online で取り直せる)
+データ/_mwb_cache/
+
+# 出力のうち、語ごとの表(ReM のレンマ・norm、写本の語形を含む)と、辞書の本文を含む表は公開しない。
+# コードを回せば作られる。公開するのは集計表だけ。
+出力/02_脚韻ペア/
+出力/**/*_pairs.csv
+出力/**/*_tokens.csv
+出力/03_e由来分析/stav_ms276_rhyme_words_e_origin.csv
+出力/03_e由来分析/stav_ms276_norm_vs_ms_vowel.csv
+出力/03_e由来分析/stav_ms276_e_origin_annotation.csv
+出力/03_e由来分析/stav_ms276_e_origin_bmz_parent.csv
+出力/03_e由来分析/stav_ms276_e_origin_koebler*.csv
+出力/03_e由来分析/stav_ms276_e_origin_mwb_register.csv
+出力/03_e由来分析/**/stav_ms276_e_origin_purity_wesle_types.csv

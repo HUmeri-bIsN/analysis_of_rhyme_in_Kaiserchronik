@@ -1,0 +1,61 @@
+﻿stratum,unit,partner_vowel,n,ë_obs,ë_exp,è_obs,è_exp,ë_share_of_row,è_share_of_row,ë_obs/exp,è_obs/exp,p_perm,p_holm,ë_examples,è_examples
+2音節韻同士,トークン,a,45,13,25.6,32,19.4,0.12,0.39,0.51,1.65,0.0,0.0005,wër(e)lt : lant / wërden : mèr(e)-garte / ge-schëhen : ge-war(e)n / swërt : swart(e),hèlle : all / ge-slèhte : mügen / wèss(e) : Sahse / ènte : lant
+2音節韻同士,トークン,ei,1,0,0.6,1,0.4,0.0,0.012,0.0,2.32,0.4332,1.0,,ge-sèllen : aller-mèiste
+2音節韻同士,トークン,i,36,10,20.5,26,15.5,0.093,0.317,0.49,1.67,0.0001,0.0013,ge-sprëchen : ge-swîchen / höuwe-schrëcke : dicke / gëben : ge-winnen / ërde : wirde,ge-sèlle : wille / hèlle : wille / zand : wilde / hant : binten
+2音節韻同士,トークン,ie,1,0,0.6,1,0.4,0.0,0.012,0.0,2.32,0.4288,1.0,,mèr(e) : schière
+2音節韻同士,トークン,o・ô,14,11,8.0,3,6.0,0.102,0.037,1.38,0.5,0.0999,0.6996,bëten/ane>+ : ge-bot / ge-bëten : ab-got / vëhten : tugen / ver-gëzzen : be-slièzen,wèllen : wèllen / wèllen : volle / ge-schaft : ofte
+2音節韻同士,トークン,u・û・uo,10,3,5.7,7,4.3,0.028,0.085,0.53,1.62,0.1031,0.6996,swërt : ant-wurt / ërde : wërden / swërt : quèl(e)n,wèllen : kunnen / kraft : luft / hant : umbe/<.+kêren / vèste : brust
+2音節韻同士,トークン,â,2,1,1.1,1,0.9,0.009,0.012,0.88,1.16,1.0,1.0,ge-sprëchen : rëchen,hër(e)-vart : drâte
+2音節韻同士,トークン,æ,1,1,0.6,0,0.4,0.009,0.0,1.76,0.0,1.0,1.0,swërt : haben,
+2音節韻同士,トークン,ê,65,64,36.9,1,28.1,0.593,0.012,1.73,0.04,0.0,0.0005,wërre : hêrre / gërne : hêrre / ërde : hêrre / gërne : hêr(e),er-wèl(e)n/ûz>+ : ge-lêret
+2音節韻同士,トークン,î,1,1,0.6,0,0.4,0.009,0.0,1.76,0.0,1.0,1.0,hëlfe : rîche,
+2音節韻同士,トークン,ü・ö系,14,4,8.0,10,6.0,0.037,0.122,0.5,1.66,0.0464,0.3716,rëht : un-zuht / wër(e)lt : ge-schèpfen / swërt : quèl(e)n / ge-lërnen : hoèren,un-krèftig : misel-sühtig / napf : kopf / ènte : zünten/ane>+ / hant : sünte
+2音節韻同士,タイプ,a,42,13,20.5,29,21.5,0.194,0.414,0.63,1.35,0.0062,0.062,wër(e)lt : lant / wërden : mèr(e)-garte / ge-schëhen : ge-war(e)n / swërt : swart(e),wèss(e) : Sahse / ènte : lant / vart : harte / nèr(e)n : mügen
+2音節韻同士,タイプ,ei,1,0,0.5,1,0.5,0.0,0.014,0.0,1.96,1.0,1.0,,ge-sèllen : aller-mèiste
+2音節韻同士,タイプ,i,32,10,15.6,22,16.4,0.149,0.314,0.64,1.35,0.0285,0.228,ge-sprëchen : ge-swîchen / höuwe-schrëcke : dicke / gëben : ge-winnen / ërde : wirde,zand : wilde / hant : binten / ge-sèlle : wille / kraft : schrift
+2音節韻同士,タイプ,ie,1,0,0.5,1,0.5,0.0,0.014,0.0,1.96,1.0,1.0,,mèr(e) : schière
+2音節韻同士,タイプ,o・ô,14,11,6.8,3,7.2,0.164,0.043,1.61,0.42,0.0233,0.2101,bëten/ane>+ : ge-bot / ge-bëten : ab-got / vëhten : tugen / ver-gëzzen : be-slièzen,wèllen : wèllen / wèllen : volle / ge-schaft : ofte
+2音節韻同士,タイプ,u・û・uo,7,2,3.4,5,3.6,0.03,0.071,0.58,1.4,0.4468,1.0,swërt : ant-wurt / ërde : wërden,hant : umbe/<.+kêren / vèste : brust / wèllen : kunnen / kraft : luft
+2音節韻同士,タイプ,â,2,1,1.0,1,1.0,0.015,0.014,1.02,0.98,1.0,1.0,ge-sprëchen : rëchen,hër(e)-vart : drâte
+2音節韻同士,タイプ,æ,1,1,0.5,0,0.5,0.015,0.0,2.04,0.0,0.4918,1.0,swërt : haben,
+2音節韻同士,タイプ,ê,25,24,12.2,1,12.8,0.358,0.014,1.96,0.08,0.0,0.0005,ge-lërnen : ge-mêren / ërde : hêrre / gërne : mêr(e) / gërne : hêrre,er-wèl(e)n/ûz>+ : ge-lêret
+2音節韻同士,タイプ,î,1,1,0.5,0,0.5,0.015,0.0,2.04,0.0,0.4932,1.0,hëlfe : rîche,
+2音節韻同士,タイプ,ü・ö系,11,4,5.4,7,5.6,0.06,0.1,0.74,1.25,0.5337,1.0,rëht : un-zuht / wër(e)lt : ge-schèpfen / swërt : quèl(e)n / ge-lërnen : hoèren,ènte : zünten/ane>+ / hant : sünte / un-krèftig : misel-sühtig / zèl(e)n : er-vüllen
+1音節韻同士,トークン,a,2,2,1.7,0,0.3,0.333,0.0,1.17,0.0,1.0,1.0,ant-wërk : star / ant-wërk : stark,
+1音節韻同士,トークン,ê,5,4,4.3,1,0.7,0.667,1.0,0.93,1.4,1.0,1.0,hër(e) : Adel-gêr / ër : Adel-gêr,hèr(e) : Adel-gêr
+1音節韻同士,タイプ,a,2,2,1.6,0,0.4,0.5,0.0,1.25,0.0,1.0,1.0,ant-wërk : star / ant-wërk : stark,
+1音節韻同士,タイプ,ê,3,2,2.4,1,0.6,0.5,1.0,0.83,1.67,1.0,1.0,ër : Adel-gêr / hër(e) : Adel-gêr,hèr(e) : Adel-gêr
+3音節以上の韻同士,トークン,a,15,8,5.0,7,10.0,0.8,0.35,1.6,0.7,0.0493,0.2467,lëben : haben / lëben : ge-haben / lëben : sagen / swëben : be-haben,mènige : ze-samen(e) / ge-schaden : haben / en-gègen(e)/dâr+ : ze-samen(e) / zwèl(i)v : ze-samen(e)
+3音節以上の韻同士,トークン,i,8,0,2.7,8,5.3,0.0,0.4,0.0,1.5,0.0292,0.1752,,mènige : himel / en-gègen(e) : himel / mènige : bil(e)de / mènige : winige
+3音節以上の韻同士,トークン,ou・au,1,0,0.3,1,0.7,0.0,0.05,0.0,1.5,1.0,1.0,,über-rèden : houbeten
+3音節以上の韻同士,トークン,o・ô,1,1,0.3,0,0.7,0.1,0.0,3.0,0.0,0.3312,1.0,swëbel : Constantinopel,
+3音節以上の韻同士,トークン,î,1,0,0.3,1,0.7,0.0,0.05,0.0,1.5,1.0,1.0,,bè(zzi)st : wîs(e)
+3音節以上の韻同士,トークン,ü・ö系,4,1,1.3,3,2.7,0.1,0.15,0.75,1.12,1.0,1.0,swëbel : übel(e),en-gègen(e)/dâr+ : übel / zwèl(i)v : küni(n)g / mènige : küni(n)g
+3音節以上の韻同士,タイプ,a,11,5,3.2,6,7.8,0.714,0.353,1.56,0.77,0.1837,0.9185,lëben : haben / lëben : ge-haben / lëben : sagen / swëben : be-haben,ge-schaden : haben / en-gègen(e)/dâr+ : ze-samen(e) / zwèl(i)v : ze-samen(e) / mènige : ze-samen(e)
+3音節以上の韻同士,タイプ,i,6,0,1.8,6,4.2,0.0,0.353,0.0,1.41,0.1273,0.7641,,en-gègen(e) : himel / mènige : himel / mènige : bil(e)de / mènige : winige
+3音節以上の韻同士,タイプ,ou・au,1,0,0.3,1,0.7,0.0,0.059,0.0,1.41,1.0,1.0,,über-rèden : houbeten
+3音節以上の韻同士,タイプ,o・ô,1,1,0.3,0,0.7,0.143,0.0,3.43,0.0,0.2934,1.0,swëbel : Constantinopel,
+3音節以上の韻同士,タイプ,î,1,0,0.3,1,0.7,0.0,0.059,0.0,1.41,1.0,1.0,,bè(zzi)st : wîs(e)
+3音節以上の韻同士,タイプ,ü・ö系,4,1,1.2,3,2.8,0.143,0.176,0.86,1.06,1.0,1.0,swëbel : übel(e),en-gègen(e)/dâr+ : übel / zwèl(i)v : küni(n)g / mènige : küni(n)g
+混合・不明,トークン,a,16,8,9.4,8,6.6,0.186,0.267,0.85,1.22,0.5684,1.0,ge-bëten : stat / gëlten : ge-winnen / snëll : kastël / sprëchen/zuo>+ : sëhen/ane>+,ane-gènge : Abraham / ver-trèten : stat / twèllen : kastël / be-hènte : ander
+混合・不明,トークン,ei,5,3,2.9,2,2.1,0.07,0.067,1.02,0.97,1.0,1.0,ër : mèister / hër(e) : mèister,ge-trègede : un-ge-wëgente / hant : wèinen
+混合・不明,トークン,i,17,8,10.0,9,7.0,0.186,0.3,0.8,1.29,0.2733,1.0,vënje : himel / vëhten : wint / er-wërben : list / rëhte : er-schricken,wèllen : sîn / èdeling : inne/dâr+ / kèbeseling : ding / mèn(ni)sche : ge-wisse
+混合・不明,トークン,ou・au,1,1,0.6,0,0.4,0.023,0.0,1.7,0.0,1.0,1.0,dër : ur-loub,
+混合・不明,トークン,o・ô,11,5,6.5,6,4.5,0.116,0.2,0.77,1.33,0.508,1.0,dër : Johannes / ge-bëten : wèllen / dër : tôd,èdel(e) : vorder / ge-rèden : wèllen / er-lèdigen : got / prèdigen : got
+混合・不明,トークン,u・û・uo,3,2,1.8,1,1.2,0.047,0.033,1.13,0.81,1.0,1.0,ër : Jupiter / ër : bruoder,bè(zzi)st : küssen
+混合・不明,トークン,â,4,3,2.4,1,1.6,0.07,0.033,1.27,0.61,0.6385,1.0,dër : bâbes(t),er-gètzen : tuon
+混合・不明,トークン,æ,1,0,0.6,1,0.4,0.0,0.033,0.0,2.43,0.407,1.0,,lègen/ane>+ : ge-wæte
+混合・不明,トークン,ê,10,9,5.9,1,4.1,0.209,0.033,1.53,0.24,0.0388,0.4268,ge-sëhen : stân/ûf>+ / gëben : gân / jëhen : ver-stân / ge-schëhen : ver-stân,bèzzer : hërze(n)-sêr
+混合・不明,トークン,î,2,2,1.2,0,0.8,0.047,0.0,1.7,0.0,0.5103,1.0,ër : snîden/ûf>+ / dër : rîche,
+混合・不明,トークン,ü・ö系,3,2,1.8,1,1.2,0.047,0.033,1.13,0.81,1.0,1.0,vënje : küni(n)g / dër : künne,hèl(e)d : küni(n)g
+混合・不明,タイプ,a,15,8,8.1,7,6.9,0.235,0.241,0.99,1.01,1.0,1.0,ge-bëten : stat / gëlten : ge-winnen / snëll : kastël / sprëchen/zuo>+ : sëhen/ane>+,ver-trèten : stat / twèllen : kastël / ane-gènge : Abraham / be-hènte : ander
+混合・不明,タイプ,ei,4,2,2.2,2,1.8,0.059,0.069,0.93,1.09,1.0,1.0,hër(e) : mèister / ër : mèister,ge-trègede : un-ge-wëgente / hant : wèinen
+混合・不明,タイプ,i,15,6,8.1,9,6.9,0.176,0.31,0.74,1.3,0.2511,1.0,vëhten : wint / vënje : himel / er-wërben : list / rëhte : er-schricken,wèllen : sîn / èdeling : inne/dâr+ / kèbeseling : ding / mèn(ni)sche : ge-wisse
+混合・不明,タイプ,ou・au,1,1,0.5,0,0.5,0.029,0.0,1.85,0.0,1.0,1.0,dër : ur-loub,
+混合・不明,タイプ,o・ô,9,3,4.9,6,4.1,0.088,0.207,0.62,1.45,0.2824,1.0,ge-bëten : wèllen / dër : tôd / dër : Johannes,èdel(e) : vorder / ge-rèden : wèllen / er-lèdigen : got / prèdigen : got
+混合・不明,タイプ,u・û・uo,3,2,1.6,1,1.4,0.059,0.034,1.24,0.72,1.0,1.0,ër : Jupiter / ër : bruoder,bè(zzi)st : küssen
+混合・不明,タイプ,â,2,1,1.1,1,0.9,0.029,0.034,0.93,1.09,1.0,1.0,dër : bâbes(t),er-gètzen : tuon
+混合・不明,タイプ,æ,1,0,0.5,1,0.5,0.0,0.034,0.0,2.17,0.4609,1.0,,lègen/ane>+ : ge-wæte
+混合・不明,タイプ,ê,8,7,4.3,1,3.7,0.206,0.034,1.62,0.27,0.0634,0.6979,ge-sëhen : stân/ûf>+ / gëben : gân / jëhen : ver-stân / ge-schëhen : ver-stân,bèzzer : hërze(n)-sêr
+混合・不明,タイプ,î,2,2,1.1,0,0.9,0.059,0.0,1.85,0.0,0.4981,1.0,ër : snîden/ûf>+ / dër : rîche,
+混合・不明,タイプ,ü・ö系,3,2,1.6,1,1.4,0.059,0.034,1.24,0.72,1.0,1.0,vënje : küni(n)g / dër : künne,hèl(e)d : küni(n)g

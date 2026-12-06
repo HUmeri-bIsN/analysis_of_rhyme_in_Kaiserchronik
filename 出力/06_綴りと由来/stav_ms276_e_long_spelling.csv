@@ -1,0 +1,63 @@
+﻿scope,cons_class,unit,ms_group,n,share,examples
+全体,全体,トークン,e,1362,0.912,hêrre herre / hêrre herren / mêr(e) mere / êre ere / mêr(e) mer
+全体,全体,トークン,e+記号,123,0.082,êr ê / êwe ê / êre êre / êre êren / hêr(e) hêr
+全体,全体,トークン,æ,6,0.004,mêr(e) mære / Bêhèim bæh / lêren gelært / vlêhen flæheten / wênig wænigen
+全体,全体,トークン,ほか(i),1,0.001,wênig wíní
+全体,全体,トークン,ほか(v),1,0.001,zwêne zuvne
+全体,全体,タイプ(レンマ×写本の文字),e,65,0.823,Bêhèim behaim / aller-êr(e)ste allererſte / alt-hêrre altheren / be-kêren bekeren / be-stân beſten
+全体,全体,タイプ(レンマ×写本の文字),e+記号,7,0.089,hêr(e) hêr / lêre lêre / wê wêtunt / êr ê / êre êre
+全体,全体,タイプ(レンマ×写本の文字),æ,5,0.063,Bêhèim bæh / lêren gelært / mêr(e) mære / vlêhen flæheten / wênig wænigen
+全体,全体,タイプ(レンマ×写本の文字),ほか(i),1,0.013,wênig wíní
+全体,全体,タイプ(レンマ×写本の文字),ほか(v),1,0.013,zwêne zuvne
+全体,流音(r・l),トークン,e,1192,0.92,hêrre herre / hêrre herren / mêr(e) mere / êre ere / mêr(e) mer
+全体,流音(r・l),トークン,e+記号,100,0.077,êr ê / êre êre / êre êren / lêre lêre / hêr(e) hêr
+全体,流音(r・l),トークン,æ,3,0.002,mêr(e) mære / lêren gelært
+全体,流音(r・l),タイプ(レンマ×写本の文字),e,36,0.837,aller-êr(e)ste allererſte / alt-hêrre altheren / be-kêren bekeren / bêr(e) perre / ent-êren enterte
+全体,流音(r・l),タイプ(レンマ×写本の文字),e+記号,5,0.116,hêr(e) hêr / lêre lêre / êr ê / êre êre / êren êrten
+全体,流音(r・l),タイプ(レンマ×写本の文字),æ,2,0.047,lêren gelært / mêr(e) mære
+全体,鼻音(m・n),トークン,e,69,0.958,zwêne zwene / gân gen / stân/ûf>+ ſten / ver-stân uerſten / zwêne zewene
+全体,鼻音(m・n),トークン,ほか(i),1,0.014,wênig wíní
+全体,鼻音(m・n),トークン,ほか(v),1,0.014,zwêne zuvne
+全体,鼻音(m・n),トークン,æ,1,0.014,wênig wænigen
+全体,鼻音(m・n),タイプ(レンマ×写本の文字),e,12,0.8,be-stân beſten / er-gân regen / ge-gân gegen / ge-stân geſten / ge-stân/ûf>+ geſten
+全体,鼻音(m・n),タイプ(レンマ×写本の文字),ほか(i),1,0.067,wênig wíní
+全体,鼻音(m・n),タイプ(レンマ×写本の文字),ほか(v),1,0.067,zwêne zuvne
+全体,鼻音(m・n),タイプ(レンマ×写本の文字),æ,1,0.067,wênig wænigen
+全体,閉鎖音(b・d・g・t など),トークン,e,20,1.0,stân ſtet / hêbrêisch ebreiſce / hêbrêisch ebreiſke / ge-stân geſtet / gân get
+全体,閉鎖音(b・d・g・t など),タイプ(レンマ×写本の文字),e,5,1.0,ge-stân geſtet / gân get / hêbrêisch hebreiſker / stân ſtet / zer-gân zerget
+全体,h・ch,トークン,e,40,0.952,vlêhen flegen / lêhen lehen / vlêhen fleget / ver-lîhen uerlech / lîhen lech
+全体,h・ch,トークン,æ,2,0.048,Bêhèim bæh / vlêhen flæheten
+全体,h・ch,タイプ(レンマ×写本の文字),e,8,0.8,Bêhèim behaim / lêhen lehen / lîhen leh / ver-lîhen uerleh / ver-zîhen uerzech
+全体,h・ch,タイプ(レンマ×写本の文字),æ,2,0.2,Bêhèim bæh / vlêhen flæheten
+全体,摩擦音(s・z・f など),トークン,e,17,0.944,êwig ewige / êwig ewigen / stân ſteſt / gân/abe>+ geſt / gân geſt
+全体,摩擦音(s・z・f など),トークン,e+記号,1,0.056,êwe ê
+全体,摩擦音(s・z・f など),タイプ(レンマ×写本の文字),e,7,0.875,gân geſt / gân/abe>+ geſt / stân ſteſt / sêw ſewe / ver-stân v͛ſteſt
+全体,摩擦音(s・z・f など),タイプ(レンマ×写本の文字),e+記号,1,0.125,êwe ê
+全体,子音なし,トークン,e,24,0.522,wê we / stân ſte / sêw ſe / klêw cle / er-gân rege
+全体,子音なし,トークン,e+記号,22,0.478,êwe ê / wê wêtunt
+全体,子音なし,タイプ(レンマ×写本の文字),e,6,0.75,er-gân rege / klêw cle / snêw ſne / stân ſte / sêw ſe
+全体,子音なし,タイプ(レンマ×写本の文字),e+記号,2,0.25,wê wêtunt / êwe ê
+脚韻語,全体,トークン,e,723,0.973,mêr(e) mere / hêrre herre / hêrre herren / êre ere / hêr(e) here
+脚韻語,全体,トークン,e+記号,17,0.023,êwe ê / êre êre / êr ê / êre êren / wê wêtunt
+脚韻語,全体,トークン,æ,3,0.004,mêr(e) mære / lêren gelært
+脚韻語,全体,タイプ(レンマ×写本の文字),e,50,0.877,alt-hêrre altheren / be-kêren bekeren / be-stân beſten / bêr(e) perre / ent-êren enterte
+脚韻語,全体,タイプ(レンマ×写本の文字),e+記号,5,0.088,lêre lêre / wê wêtunt / êr ê / êre êre / êwe ê
+脚韻語,全体,タイプ(レンマ×写本の文字),æ,2,0.035,lêren gelært / mêr(e) mære
+脚韻語,流音(r・l),トークン,e,654,0.979,mêr(e) mere / hêrre herre / hêrre herren / êre ere / hêr(e) here
+脚韻語,流音(r・l),トークン,e+記号,11,0.016,êre êre / êr ê / êre êren / lêre lêre
+脚韻語,流音(r・l),トークン,æ,3,0.004,mêr(e) mære / lêren gelært
+脚韻語,流音(r・l),タイプ(レンマ×写本の文字),e,28,0.848,alt-hêrre altheren / be-kêren bekeren / bêr(e) perre / ent-êren enterte / ge-lêren gelerte
+脚韻語,流音(r・l),タイプ(レンマ×写本の文字),e+記号,3,0.091,lêre lêre / êr ê / êre êre
+脚韻語,流音(r・l),タイプ(レンマ×写本の文字),æ,2,0.061,lêren gelært / mêr(e) mære
+脚韻語,鼻音(m・n),トークン,e,24,1.0,stân/ûf>+ ſten / er-gân regen / ver-stân uerſten / zwêne zwene / ge-stân geſten
+脚韻語,鼻音(m・n),タイプ(レンマ×写本の文字),e,10,1.0,be-stân beſten / er-gân regen / ge-gân gegen / ge-stân geſten / gân gen
+脚韻語,閉鎖音(b・d・g・t など),トークン,e,1,1.0,zer-gân zerget
+脚韻語,閉鎖音(b・d・g・t など),タイプ(レンマ×写本の文字),e,1,1.0,zer-gân zerget
+脚韻語,h・ch,トークン,e,22,1.0,vlêhen flegen / lêhen lehen / vlêhen flehen / ver-zîhen uerzech / lîhen lech
+脚韻語,h・ch,タイプ(レンマ×写本の文字),e,5,1.0,lêhen lehen / lîhen lech / ver-zîhen uerzech / vlêhe flehen / vlêhen ulegete
+脚韻語,摩擦音(s・z・f など),トークン,e,5,1.0,gân geſt / gân/abe>+ geſt / stân ſteſt / sêw ſewe / êwe ewe
+脚韻語,摩擦音(s・z・f など),タイプ(レンマ×写本の文字),e,5,1.0,gân geſt / gân/abe>+ geſt / stân ſteſt / sêw ſewe / êwe ewe
+脚韻語,子音なし,トークン,e,17,0.739,wê we / stân ſte / sêw ſe / klêw cle / snêw ſne
+脚韻語,子音なし,トークン,e+記号,6,0.261,êwe ê / wê wêtunt
+脚韻語,子音なし,タイプ(レンマ×写本の文字),e,5,0.714,klêw cle / snêw ſne / stân ſte / sêw ſe / wê we
+脚韻語,子音なし,タイプ(レンマ×写本の文字),e+記号,2,0.286,wê wêtunt / êwe ê
