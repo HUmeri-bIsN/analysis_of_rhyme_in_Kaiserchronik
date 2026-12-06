@@ -1,9 +1,9 @@
 """集計の対象の表を作る(どの集計もここから読む)。
 
-load_words(labels) … 脚韻語1語 = 1行の表にラベルを付け、決まった除外をしたもの。
+load_words() … 脚韻語1語 = 1行の表に ReM のラベルを付け、決まった除外をしたもの。
   除外(2026-11-23 決定): 奇数の段落の組。固有名詞(ReM の品詞 NE)は e のラベルを外す(e 以外の母音の相手としては残る)。
-e_pairs(labels) … 両側が ë / è の組(1組 = 1行)。重い語尾で韻を踏む語を含む組は除く。後ろの子音の類も付ける。
-other_vowel_words(labels) … ë / è の語と、e 以外の母音の相手の組(相手がラテン語の組は除く、2026-11-25 決定)。
+e_pairs() … 両側が ë / è の組(1組 = 1行)。重い語尾で韻を踏む語を含む組は除く。後ろの子音の類も付ける。
+other_vowel_words() … ë / è の語と、e 以外の母音の相手の組(相手がラテン語の組は除く、2026-11-25 決定)。
 """
 import numpy as np
 import pandas as pd
@@ -17,10 +17,10 @@ def load_annotation():
     return pd.read_csv(config.ANNOTATION)
 
 
-def load_words(labels):
-    """labels: 'rem' / 'annotation'。列: 語の情報、e_origin、syll(1・2・3音節)、suffix_rhyme、stratum(組の音節の層)。"""
+def load_words():
+    """列: 語の情報、e_origin、syll(1・2・3音節)、suffix_rhyme、stratum(組の音節の層)。"""
     words = pd.read_csv(config.WORDS)
-    w = lab.apply_labels(words, load_annotation(), labels)
+    w = lab.apply_rem_labels(words, load_annotation())
     odd = pd.read_csv(config.PAIRS, usecols=['odd_section'])['odd_section']
     w = w[~w['pair_index'].map(odd).astype(bool)].copy()
     for pre in ('', 'partner_'):
@@ -58,8 +58,8 @@ def per_side(p, func, name):
     return p
 
 
-def e_pairs(labels, keep_excluded=False):
-    p = e_pairs_from_words(load_words(labels), keep_excluded)
+def e_pairs(keep_excluded=False):
+    p = e_pairs_from_words(load_words(), keep_excluded)
     return add_cons_class(p) if not keep_excluded else p
 
 
@@ -81,8 +81,8 @@ def other_vowel_words_from(w):
     return w
 
 
-def other_vowel_words(labels):
+def other_vowel_words():
     """1語 = 1行(片側だけが ë / è なので1組を1回だけ数える)。stratum は 1・2・3音節韻同士、それ以外は「混合・不明」。"""
-    w = other_vowel_words_from(load_words(labels))
+    w = other_vowel_words_from(load_words())
     w['stratum'] = w['stratum'].where(w['stratum'].isin(ph.SYLL3), '混合・不明')
     return w

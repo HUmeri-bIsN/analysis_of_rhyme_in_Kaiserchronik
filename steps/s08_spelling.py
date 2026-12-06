@@ -2,7 +2,7 @@
 
 A. 本文全体の語で、ë と è の強勢母音が写本でどう書かれているか(tokens・summary)。
    対象は ReM(M121Y)の語とアラインメントできた語のうち、語形の強勢母音が e で由来が ë / è の語。
-   脚韻語は annotation 込みのラベル、それ以外は自動ラベル。æ の割合の差はレンマ単位の並べ替え検定(画面に出す)。
+   ラベルは ReM のレンマの自動ラベル(脚韻語のうち強勢母音の取り違えの語は外す。手順4〜7と同じ)。æ の割合の差はレンマ単位の並べ替え検定(画面に出す)。
 B. 脚韻の e どうしの組(ReM のみ、手順4の組)で、両側の写本の文字の組み合わせ(pairs・pairs_summary)。
 C. Bl. 1・8(主な写字生とは別の手で書き直された葉、Gaertner 1999)とそれ以外で A・B を比べる(hands)。
 D. 脚韻語の強勢母音を norm と写本で比べる(norm_vs_ms_vowel。norm で語を選ぶことの代償の確認、3.4.1)。
@@ -22,7 +22,7 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import config  # noqa: E402
-from kchr import rem, spelling, stress, tei  # noqa: E402
+from kchr import labels, rem, spelling, stress, tei  # noqa: E402
 
 OTHER_HAND = {'1r', '1v', '8r', '8v'}
 
@@ -76,7 +76,7 @@ def tokens_table():
     sm = SequenceMatcher(None, [rem.normalize_for_alignment(w) for w in wa],
                          [rem.normalize_for_alignment(w) for w in toks['dipl_utf']], autojunk=False)
     ann = pd.read_csv(config.ANNOTATION)
-    manual = ann.dropna(subset=['e_origin']).set_index(['lemma', 'norm'])['e_origin'].to_dict()
+    errors = labels.stress_error_keys(ann)
     rows = []
     for b in sm.get_matching_blocks():
         for t in range(b.size):
@@ -86,7 +86,7 @@ def tokens_table():
             if not isinstance(lemma, str) or not isinstance(norm, str):
                 continue
             info = stress.word_info(lemma, norm, pos)
-            label = manual.get((lemma, norm), info['e_origin_auto']) if last[i] else info['e_origin_auto']
+            label = None if (last[i] and (lemma, norm) in errors) else info['e_origin_auto']
             if label not in ('ë', 'è'):
                 continue
             form = re.sub(r'[.,:;]', '', wa[i])
@@ -130,7 +130,7 @@ def ae_test(tok, seed=20261104):
 
 
 def pair_spelling():
-    p = pd.read_csv(config.out_dir_e('rem') / 'stav_ms276_e_origin_self_pairing_pairs.csv', keep_default_na=False)
+    p = pd.read_csv(config.out_dir_e() / 'stav_ms276_e_origin_self_pairing_pairs.csv', keep_default_na=False)
     p = p[p['excluded'] == ''].copy()
     s = pd.read_csv(config.PAIRS, keep_default_na=False, dtype=str)
     p['ms1'] = [side_letter(s.iloc[int(r.pair_index)], r.form, r.lemma) for r in p.itertuples()]

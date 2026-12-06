@@ -12,13 +12,12 @@ STEPS = [
     ('s01_couplets.py', []),
     ('s02_words_annotation.py', []),
     ('s03_annotation_sources.py', []),
-    ('s04_self_pairing.py', ['--labels', 'rem']), ('s04_self_pairing.py', ['--labels', 'annotation']),
-    ('s05_partner_other.py', ['--labels', 'rem']), ('s05_partner_other.py', ['--labels', 'annotation']),
-    ('s06_conditions.py', ['--labels', 'rem']), ('s06_conditions.py', ['--labels', 'annotation']),
-    ('s07_robustness.py', ['--labels', 'rem']), ('s07_robustness.py', ['--labels', 'annotation']),
+    ('s04_self_pairing.py', []),
+    ('s05_partner_other.py', []),
+    ('s06_conditions.py', []),
+    ('s07_robustness.py', []),
     ('s08_spelling.py', []),
     ('s09_power.py', []),
-    ('s10_compare_labels.py', []),
     ('s11_e_long.py', []),
 ]
 

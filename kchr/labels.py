@@ -1,8 +1,7 @@
-"""脚韻語1語 = 1行の表と、由来のラベルの付け方(ReM のみ / annotation 込み)、annotation の雛形。
+"""脚韻語1語 = 1行の表と、由来のラベルの付け方、annotation(ラベルの確認表)の雛形。
 
-ラベルの2つの版:
-  rem        … ReM のレンマの自動ラベル(ë / è)だけ。review の語と、強勢母音の取り違えの行は外す。本文の主の集計。
-  annotation … 手作業の確認表(annotation)の e_origin(review の語への提案も含む)。比較用。
+集計のラベルは ReM のレンマの自動ラベル(ë / è)だけ(apply_rem_labels())。review の語と、強勢母音の取り違えの行は外す。
+annotation はラベルの確認(3.2.2)に使い、集計のラベルは書き換えない。
 """
 import pandas as pd
 
@@ -25,19 +24,6 @@ def build_rhyme_word_table(pairs):
     return pd.DataFrame(records)
 
 
-def apply_annotation(words, annotation):
-    """annotation 込みのラベル: (lemma, norm) が annotation にあればその e_origin、無ければ自動ラベル。サブラベルも付ける。"""
-    out = words.copy()
-    manual = annotation.dropna(subset=['e_origin']).set_index(['lemma', 'norm'])['e_origin'].to_dict()
-    s = annotation[annotation['sub_label'].fillna('') != '']
-    sub = s.set_index(['lemma', 'norm'])['sub_label'].to_dict()
-    for pre in ('', 'partner_'):
-        keys = list(zip(out[f'{pre}lemma'], out[f'{pre}norm']))
-        out[f'{pre}e_origin'] = [manual.get(k, a) for k, a in zip(keys, out[f'{pre}e_origin_auto'])]
-        out[f'{pre}sub_label'] = [sub.get(k, '') for k in keys]
-    return out
-
-
 def stress_error_keys(annotation):
     """強勢母音の取り違え(プログラムの不具合)で「対象外」にした (lemma, norm)。note に「プログラムの取り違え」とある行。"""
     note = annotation['note'].fillna('').astype(str)
@@ -46,19 +32,14 @@ def stress_error_keys(annotation):
 
 
 def apply_rem_labels(words, annotation):
-    """ReM のみのラベル: 自動ラベルが ë / è ならそのまま、review と取り違えの行は None。サブラベルは使わない。"""
+    """集計のラベル: 自動ラベルが ë / è ならそのまま、review と取り違えの行は None。"""
     out = words.copy()
     errors = stress_error_keys(annotation)
     for pre in ('', 'partner_'):
         keys = list(zip(out[f'{pre}lemma'], out[f'{pre}norm']))
         out[f'{pre}e_origin'] = [None if (k in errors or a not in ('ë', 'è')) else a
                                  for k, a in zip(keys, out[f'{pre}e_origin_auto'])]
-        out[f'{pre}sub_label'] = ''
     return out
-
-
-def apply_labels(words, annotation, labels):
-    return apply_rem_labels(words, annotation) if labels == 'rem' else apply_annotation(words, annotation)
 
 
 # ---------- annotation の雛形 ----------

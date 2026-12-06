@@ -8,12 +8,11 @@
   D. 流音の前の重子音(liquid_gemination)… rr・ll の語を含む組を除いても偏りが残るか(4.4.3)。
   E. 閉鎖音の前の開いた音節の頑健性(stop_open_robustness)… 早く e になった語・強変化動詞の ë を含む組を除く(5.2)。
   F. 純粋な組の内訳と Wesle の再検証(purity_wesle)… Zwierzina 1901b の基準と、r の前の1音節韻と -erte 型(4.5、5.3)。
-乱数の種は分析ごとに固定(前の版と同じ値)。
-出力(出力/03_e由来分析/[ReMのみ/]): stav_ms276_e_origin_{by_consonant,kadenz,stop_openness,liquid_gemination,
+乱数は使わない(検定はどれも正確計算)。
+出力(出力/03_e由来分析/ReMのみ/): stav_ms276_e_origin_{by_consonant,kadenz,stop_openness,liquid_gemination,
   stop_open_robustness,purity_wesle}[_diff|_pairs|_types].csv
-使い方: python steps/s06_conditions.py [--labels rem|annotation]
+使い方: python steps/s06_conditions.py
 """
-import argparse
 import sys
 from pathlib import Path
 
@@ -24,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import config  # noqa: E402
 from kchr import pairs, phonology as ph  # noqa: E402
 from kchr.phonology import LIQ, STOP  # noqa: E402
-from kchr.stats import stats, stats_rows, stratum_difference  # noqa: E402
+from kchr.stats import stats_rows, stratum_difference  # noqa: E402
 
 
 def save(df, out, name):
@@ -33,7 +32,6 @@ def save(df, out, name):
 
 # ---------- A. 後続子音 ----------
 def by_consonant(p, out):
-    rng = np.random.default_rng(20261105)
     rel = pd.read_csv(config.RELIABLE_SECTIONS)
     sec = pd.read_csv(config.PAIRS, usecols=['section'])['section']
     rel_idx = set(sec.index[sec.isin(rel.loc[rel['reliable'], 'section'])])
@@ -42,26 +40,21 @@ def by_consonant(p, out):
     def summarize(df, label):
         rows = []
         for cls in ph.CONS_CLASSES + ['類が違う', '不明']:
-            rows += stats_rows(df[df['cons_class'] == cls], rng, data=label, **{'class': cls})
+            rows += stats_rows(df[df['cons_class'] == cls], data=label, **{'class': cls})
         return rows
 
     rows = summarize(p, 'A. 全部の組')
-    # 前の版には「ずれの疑いを除く」の行があった(旧い組の概念。Schröder の組では全部の組と同じ)。
-    # 乱数の進み方を前の版と同じにして、本文の p 値(モンテカルロの部分)を変えないために、同じ計算をもう一度して捨てる。
-    summarize(p, '(捨てる)')
     rows += summarize(c, 'B. 確実な段落')
     for label, d in (('A. 全部の組', p), ('B. 確実な段落', c)):
-        rows += stats_rows(d, rng, data=label, **{'class': '全体'})
+        rows += stats_rows(d, data=label, **{'class': '全体'})
     res = pd.DataFrame(rows)
     res = res[['data', 'class'] + [x for x in res.columns if x not in ('data', 'class')]]
     save(res, out, 'stav_ms276_e_origin_by_consonant.csv')
 
     diffs = []
-    for label, d in (('A. 全部の組', p), ('(捨てる)', p), ('B. 確実な段落', c)):
+    for label, d in (('A. 全部の組', p), ('B. 確実な段落', c)):
         for unit, h in (('トークン', d), ('タイプ', d.drop_duplicates('type_key'))):
-            r = {'data': label, 'unit': unit, **stratum_difference(h, LIQ, STOP, rng, col='cons_class')}
-            if label != '(捨てる)':
-                diffs.append(r)
+            diffs.append({'data': label, 'unit': unit, **stratum_difference(h, LIQ, STOP, col='cons_class')})
     diff = pd.DataFrame(diffs)
     save(diff, out, 'stav_ms276_e_origin_by_consonant_diff.csv')
     cols = ['pair_index', 'cons_class', 'c1', 'c2', 'combo', 'form', 'lemma', 'norm', 'e_origin',
@@ -75,34 +68,31 @@ KADENZ_TYPES = ['1音節 stumpf', '2音節 stumpf', 'klingend', 'その他', 'Ka
 
 
 def kadenz(p, out):
-    rng = np.random.default_rng(20261122)
     p = pairs.per_side(p.copy(), ph.kadenz, 'k')
     p['kadenz'] = [ph.pair_type(a, b, 'Kadenz が違う') for a, b in zip(p['k1'], p['k2'])]
     p['wesle'] = p['kadenz'].replace({'1音節 stumpf': 'stumpf', '2音節 stumpf': 'stumpf'})
     rows = []
     for scope, g0 in (('全体', p), ('流音の前', p[p['cons_class'] == LIQ]), ('閉鎖音の前', p[p['cons_class'] == STOP])):
         for t in KADENZ_TYPES:
-            rows += stats_rows(g0[g0['kadenz'] == t], rng, 群=f'{scope} / {t}')
-        rows += stats_rows(g0[g0['wesle'] == 'stumpf'], rng, 群=f'{scope} / stumpf(1音節+2音節)')
-    # 流音の前を r と l に分ける(両側の強勢母音のすぐ後ろが同じ文字の組。5.3 第二、2026-12-06 ハル決定)。
-    # 前からある行の p 値(モンテカルロの部分)を変えないよう、乱数は別にし、行は最後に足す。
-    rng2 = np.random.default_rng(20261206)
+            rows += stats_rows(g0[g0['kadenz'] == t], 群=f'{scope} / {t}')
+        rows += stats_rows(g0[g0['wesle'] == 'stumpf'], 群=f'{scope} / stumpf(1音節+2音節)')
+    # 流音の前を r と l に分ける(両側の強勢母音のすぐ後ろが同じ文字の組。4.4.3・5.3)。
     liq = pairs.per_side(p[p['cons_class'] == LIQ].copy(), ph.coda, 'cd')
     liq['rl'] = [(a[0] if a[0] == b[0] else 'r・l が違う') if a and b else '不明' for a, b in zip(liq['cd1'], liq['cd2'])]
     for letter in ('r', 'l'):
         g0 = liq[liq['rl'] == letter]
         for t in KADENZ_TYPES:
-            rows += stats_rows(g0[g0['kadenz'] == t], rng2, 群=f'流音の前({letter}) / {t}')
+            rows += stats_rows(g0[g0['kadenz'] == t], 群=f'流音の前({letter}) / {t}')
     res = pd.DataFrame(rows)
     save(res, out, 'stav_ms276_e_origin_kadenz.csv')
     diffs = []
     for scope, g0 in (('全体', p), ('流音の前', p[p['cons_class'] == LIQ])):
         for col, s1, s2 in (('kadenz', '1音節 stumpf', '2音節 stumpf'), ('wesle', 'stumpf', 'klingend')):
             for unit, h in (('トークン', g0), ('タイプ', g0.drop_duplicates('type_key'))):
-                diffs.append({'範囲': scope, 'unit': unit, **stratum_difference(h, s1, s2, rng, col=col)})
+                diffs.append({'範囲': scope, 'unit': unit, **stratum_difference(h, s1, s2, col=col)})
     kl = liq[(liq['kadenz'] == 'klingend') & liq['rl'].isin(['r', 'l'])]
     for unit, h in (('トークン', kl), ('タイプ', kl.drop_duplicates('type_key'))):
-        diffs.append({'範囲': '流音の前の klingend(r と l)', 'unit': unit, **stratum_difference(h, 'r', 'l', rng2, col='rl')})
+        diffs.append({'範囲': '流音の前の klingend(r と l)', 'unit': unit, **stratum_difference(h, 'r', 'l', col='rl')})
     diff = pd.DataFrame(diffs)
     save(diff, out, 'stav_ms276_e_origin_kadenz_diff.csv')
     cols = ['pair_index', 'kadenz', 'k1', 'k2', 'cons_class', 'combo', 'form', 'lemma', 'norm', 'e_origin',
@@ -122,14 +112,13 @@ def stop_pairs(p):
 
 
 def stop_openness(p, out):
-    rng = np.random.default_rng(20261117)
     s = stop_pairs(p)
     rows = []
     for t in OPEN_TYPES + ['閉鎖音の前 全体']:
-        rows += stats_rows(s if t == '閉鎖音の前 全体' else s[s['open'] == t], rng, 型=t)
+        rows += stats_rows(s if t == '閉鎖音の前 全体' else s[s['open'] == t], 型=t)
     res = pd.DataFrame(rows)
     save(res, out, 'stav_ms276_e_origin_stop_openness.csv')
-    diff = pd.DataFrame([{'unit': u, **stratum_difference(h, '開いた音節', '閉じた音節', rng, col='open')}
+    diff = pd.DataFrame([{'unit': u, **stratum_difference(h, '開いた音節', '閉じた音節', col='open')}
                          for u, h in (('トークン', s), ('タイプ', s.drop_duplicates('type_key')))])
     save(diff, out, 'stav_ms276_e_origin_stop_openness_diff.csv')
     cols = ['pair_index', 'open', 'o1', 'o2', 'combo', 'form', 'lemma', 'norm', 'e_origin',
@@ -144,7 +133,6 @@ LIQ_TYPES = ['重子音', '流音+子音', '開いた音節', '語末', '型が�
 
 
 def liquid_gemination(p, out):
-    rng = np.random.default_rng(20261117)
     stops = p[p['cons_class'] == STOP].copy()
     q = pairs.per_side(p[p['cons_class'] == LIQ].copy(), ph.liquid_type, 't')
     q['ltype'] = [ph.pair_type(a, b) for a, b in zip(q['t1'], q['t2'])]
@@ -153,7 +141,7 @@ def liquid_gemination(p, out):
     subsets.update({t: q[q['ltype'] == t] for t in LIQ_TYPES})
     rows = []
     for name, g in subsets.items():
-        rows += stats_rows(g, rng, 対象=name)
+        rows += stats_rows(g, 対象=name)
     res = pd.DataFrame(rows)
     save(res, out, 'stav_ms276_e_origin_liquid_gemination.csv')
     # 比べる相手: 閉鎖音の前の全体と、開いた音節だけ(本文 4.4.2 は開いた音節。閉じた音節の è–è を除いて条件をそろえる。2026-12-05 ハル決定)
@@ -164,7 +152,7 @@ def liquid_gemination(p, out):
         both = pd.concat([q[~q['has_gem']].assign(grp='流音(重子音を除く)'), st.assign(grp='閉鎖音')])
         for u, h in (('トークン', both), ('タイプ', both.drop_duplicates(['grp', 'type_key']))):
             diff_rows.append({'比べる相手': tname, 'unit': u,
-                              **stratum_difference(h, '流音(重子音を除く)', '閉鎖音', rng, col='grp')})
+                              **stratum_difference(h, '流音(重子音を除く)', '閉鎖音', col='grp')})
     diff = pd.DataFrame(diff_rows)
     save(diff, out, 'stav_ms276_e_origin_liquid_gemination_diff.csv')
     cols = ['pair_index', 'ltype', 't1', 't2', 'combo', 'form', 'lemma', 'norm', 'e_origin',
@@ -176,7 +164,6 @@ def liquid_gemination(p, out):
 
 # ---------- E. 閉鎖音の前の開いた音節の頑健性 ----------
 def stop_open_robustness(p, out):
-    rng = np.random.default_rng(20261117)
     s = stop_pairs(p)
     s = s[(s['o1'] == '開いた音節') & (s['o2'] == '開いた音節')].copy()
     for side, lem, lab, pos in (('1', 'lemma', 'e_origin', 'pos'), ('2', 'partner_lemma', 'partner_e_origin', 'partner_pos')):
@@ -195,7 +182,7 @@ def stop_open_robustness(p, out):
     }
     rows = []
     for name, g in subsets.items():
-        for r in stats_rows(g, rng, 対象=name):
+        for r in stats_rows(g, 対象=name):
             h = g if r['unit'] == 'トークン' else g.drop_duplicates('type_key')
             ee = h[h['combo'] == 'èë']
             rows.append({**r, 'ëè_早いe': int(ee['early'].sum()), 'ëè_強変化': int(ee['strong'].sum()),
@@ -219,7 +206,6 @@ def r_pairs(p):
 
 
 def purity_wesle(p, out):
-    rng = np.random.default_rng(20261121)
     rows, types = [], []
 
     def type_list(g, label):
@@ -233,16 +219,16 @@ def purity_wesle(p, out):
     groups = [('A 流音の前 全体', p[p['cons_class'] == LIQ]), ('A 閉鎖音の前 全体', s)]
     groups += [(f'A 閉鎖音の前 {o}', s[s['open'] == o]) for o in ('開いた音節', '閉じた音節', '語末', '型が違う')]
     for label, g in groups:
-        rows += stats_rows(g, rng, 群=label)
+        rows += stats_rows(g, 群=label)
         types.append(type_list(g, label))
     # B. Wesle の数え方(r の前)
     r = r_pairs(p)
     for k in sorted(r['wesle'].unique()):
         g = r[r['wesle'] == k]
-        rows += stats_rows(g, rng, 群=f'B r の前 {k}')
+        rows += stats_rows(g, 群=f'B r の前 {k}')
         types.append(type_list(g, f'B r の前 {k}'))
-    rows += stats_rows(r[r['stratum'] == '1音節韻同士'], rng, 群='B r の前 1音節韻 全体')
-    rows += stats_rows(r[r['stratum'] == '2音節韻同士'], rng, 群='B r の前 2音節韻 全体')
+    rows += stats_rows(r[r['stratum'] == '1音節韻同士'], 群='B r の前 1音節韻 全体')
+    rows += stats_rows(r[r['stratum'] == '2音節韻同士'], 群='B r の前 2音節韻 全体')
 
     r['cmp'] = np.where(r['stratum'] == '1音節韻同士', '1音節韻の r',
                         np.where(r['wesle'] == '2音節韻 / r + 子音', '2音節韻の r + 子音(-erte 型)', ''))
@@ -251,7 +237,7 @@ def purity_wesle(p, out):
     diffs = []
     for col, s2 in (('cmp', '2音節韻の r + 子音(-erte 型)'), ('cmp2', '2音節韻の r')):
         for unit, h in (('トークン', r), ('タイプ', r.drop_duplicates('type_key'))):
-            diffs.append({'unit': unit, **stratum_difference(h, '1音節韻の r', s2, rng, col=col)})
+            diffs.append({'unit': unit, **stratum_difference(h, '1音節韻の r', s2, col=col)})
     # -erte 型の ë–è の組の一覧(詩行番号つき。5.3 第三の付録用、2026-12-06 ハル決定)
     erte = r[(r['wesle'] == '2音節韻 / r + 子音') & (r['combo'] == 'èë')].copy()
     vs = pd.read_csv(config.PAIRS, usecols=['schroeder1', 'schroeder2'])
@@ -273,9 +259,9 @@ def purity_wesle(p, out):
     return res, diff
 
 
-def main(labels):
-    out = config.out_dir_e(labels)
-    p = pairs.e_pairs(labels)
+def main():
+    out = config.out_dir_e()
+    p = pairs.e_pairs()
     pd.set_option('display.width', 250)
     show = ['pairs', 'obs_ëë', 'exp_ëë', 'obs_èè', 'exp_èè', 'obs_ëè', 'exp_ëè', 'same_share_obs', 'same_share_exp', 'p_exact']
     res, diff = by_consonant(p, out)
@@ -293,6 +279,4 @@ def main(labels):
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--labels', choices=['rem', 'annotation'], default='rem')
-    main(ap.parse_args().labels)
+    main()

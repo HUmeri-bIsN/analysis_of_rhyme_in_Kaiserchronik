@@ -40,12 +40,12 @@ ANNOTATION = OUT_E / 'stav_ms276_e_origin_annotation.csv'
 RELIABLE_SECTIONS = OUT_RELIABLE / 'stav_ms276_reliable_sections_schroeder.csv'
 
 # ---- 集計の設定 ----
-N_PERM = 20000        # モンテカルロ並べ替えの回数
+N_PERM = 20000        # モンテカルロ並べ替えの回数(e 以外の母音の分布と、綴りの æ の割合の検定)
 CRESCENTIA = (11352, 12812)   # Schröder 版の詩行番号(Kaiserchronik digital の章 30.1–30.3)
 
 
-def out_dir_e(labels):
-    """e の集計の出力先。labels = 'rem'(ReM のレンマだけ。本文の主の集計)/ 'annotation'(手作業の確認込み。比較用)。"""
-    d = OUT_E / 'ReMのみ' if labels == 'rem' else OUT_E
+def out_dir_e():
+    """e の集計の出力先(ラベルは ReM のレンマの自動ラベル。本文の集計)。"""
+    d = OUT_E / 'ReMのみ'
     d.mkdir(parents=True, exist_ok=True)
     return d

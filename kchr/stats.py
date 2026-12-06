@@ -5,16 +5,15 @@
      期待値 E[ëë] = P · n_ë(n_ë−1) / (N(N−1))、N = 2P(è も同じ。ëè は残り)
      p_exact … 正確な片側 p 値(本文で使う値。2026-11-24 決定)。ë–ë が k 組・ë–è が m 組・è–è が j 組になる置き方は
                P!/(k! m! j!) · 2^m、全体は C(2P, n_ë)。Hardy–Weinberg 平衡の正確検定と同じ構造(Wigginton/Cutler/Abecasis 2005)。
-     p_perm  … 同じことを並べ替え(N_PERM 回)で求めた値。比較のために残す(本文では使わない)。
-               2026-11-26 に群の差の検定を正確計算に変えて乱数を使わなくなったので、p_perm の値は前の版から少し動く。
      alpha   … 偏りの強さ α = (観測 − E) / (1 − E) = 1 − 観測の ë–è / 期待の ë–è(E = 同じ由来どうしの期待の割合)。
                Krippendorff の α(名義尺度・評定者2人・欠損なし)と同じ式。片方のラベルしかないときは NaN。
 2. 二つの群で偏りの強さが違うか(stratum_difference()): α の差の正確検定(両側、2026-11-26 ハル決定)。
    2つの群を合わせた組の型の数 (ëë, ëè, èè) と、各群の組の数を固定し、群1 に入る (x, y, z) を全部数える(多変量超幾何)。
    |Δα| が観測以上になる配置の確率の合計が p。どちらかの群の α が NaN になる配置は Δ = 0、観測の Δα が NaN なら p も NaN。
    先例: Donner/Zou 2002(一致係数の群の比較)、Goudet/Perrin/Waser 2002(F_IS の差を群のラベルの振り直しで検定)。
-3. e 以外の母音の相手の分布が ë と è で違うか(partner_test()): χ² 統計量の並べ替え検定。母音ごとの並べ替え検定と Holm 補正。
-4. 検出力(power()): 同じ由来の組1つごとに重み exp(beta) を掛けた分布で、片側5%の並べ替え検定が有意になる確率。
+3. e 以外の母音の相手の分布が ë と è で違うか(partner_test()): χ² 統計量のモンテカルロ並べ替え検定(N_PERM 回)。
+   母音ごとの並べ替え検定と Holm 補正。乱数を使うのはこの検定だけ。
+4. 検出力(power()): 同じ由来の組1つごとに重み exp(beta) を掛けた分布で、1. の正確検定(片側5%)が有意になる確率。
 """
 from math import exp, lgamma, log
 
@@ -40,7 +39,7 @@ def exact_p_same(P, n_e, obs_ee):
     return min(p, 1.0)
 
 
-def stats(labels1, labels2, rng):
+def stats(labels1, labels2):
     a = np.asarray(labels1) == 'ë'
     b = np.asarray(labels2) == 'ë'
     P = len(a)
@@ -53,12 +52,6 @@ def stats(labels1, labels2, rng):
     exp_ee = P * n_e * (n_e - 1) / (N * (N - 1)) if N > 1 else np.nan
     exp_uu = P * n_u * (n_u - 1) / (N * (N - 1)) if N > 1 else np.nan
     exp_eu = P - exp_ee - exp_uu
-    slots = np.concatenate([a, b])
-    perm_ee = np.empty(N_PERM, dtype=int)
-    for i in range(N_PERM):
-        s = rng.permutation(slots)
-        perm_ee[i] = (s[:P] & s[P:]).sum()
-    p_value = (np.sum(perm_ee >= obs_ee) + 1) / (N_PERM + 1)
     return {
         'pairs': P, 'ë_slots': n_e, 'è_slots': n_u,
         'obs_ëë': obs_ee, 'exp_ëë': round(exp_ee, 1), 'obs/exp_ëë': round(obs_ee / exp_ee, 2) if exp_ee else np.nan,
@@ -67,18 +60,17 @@ def stats(labels1, labels2, rng):
         'same_share_obs': round((obs_ee + obs_uu) / P, 3),
         'same_share_exp': round((exp_ee + exp_uu) / P, 3),
         'alpha': round(alpha_counts(obs_ee, obs_eu, obs_uu), 3),
-        'p_perm': round(p_value, 4),
         'p_exact': float(f'{exact_p_same(P, n_e, obs_ee):.4g}'),
     }
 
 
-def stats_rows(g, rng, **keys):
+def stats_rows(g, **keys):
     """トークンとタイプ(レンマの組の異なり)の2行。組が2つ未満の単位は飛ばす。"""
     rows = []
     for unit, h in (('トークン', g), ('タイプ', g.drop_duplicates('type_key'))):
         if len(h) < 2:
             continue
-        rows.append({**keys, 'unit': unit, **stats(h['e_origin'], h['partner_e_origin'], rng)})
+        rows.append({**keys, 'unit': unit, **stats(h['e_origin'], h['partner_e_origin'])})
     return rows
 
 
@@ -101,24 +93,14 @@ def _exp_same(ee, eu, uu):
     return (n_e * (n_e - 1) + n_u * (n_u - 1)) / (N * (N - 1))
 
 
-def excess_counts(ee, eu, uu):
-    P = ee + eu + uu
-    return (ee + uu) / P - _exp_same(ee, eu, uu) if P else np.nan
-
-
 def alpha_counts(ee, eu, uu):
-    """α = excess / (1 − E) = 1 − 観測の ë–è の割合 / 期待の ë–è の割合。
+    """α = (観測 − E) / (1 − E) = 1 − 観測の ë–è の割合 / 期待の ë–è の割合(E = 同じ由来どうしの期待の割合)。
     Krippendorff の α(名義尺度・評定者2人・欠損なし)と同じ式。1 − E = 0(片方のラベルしかない)なら NaN。"""
     P = ee + eu + uu
     E = _exp_same(ee, eu, uu)
     if not P or np.isnan(E) or 1 - E <= 1e-12:
         return np.nan
     return 1 - (eu / P) / (1 - E)
-
-
-def excess(g):
-    """同じ由来どうしの割合 − 偶然の期待値。"""
-    return excess_counts(*pair_counts(g))
 
 
 def alpha(g):
@@ -153,9 +135,8 @@ def exact_difference(c1, c2):
     return d_obs, min(p, 1.0)
 
 
-def stratum_difference(p, s1, s2, rng=None, col='stratum'):
-    """群 s1 と s2 で偏りの強さ(α)が違うかの正確検定(両側、exact_difference())。群は列 col で決める。
-    rng は前の版(並べ替え検定)との互換のために受けるだけで、使わない。excess の差も比較用に残す。"""
+def stratum_difference(p, s1, s2, col='stratum'):
+    """群 s1 と s2 で偏りの強さ(α)が違うかの正確検定(両側、exact_difference())。群は列 col で決める。"""
     g = p[p[col].isin([s1, s2])]
     c1, c2 = pair_counts(g[g[col] == s1]), pair_counts(g[g[col] == s2])
     a1, a2 = alpha_counts(*c1), alpha_counts(*c2)
@@ -166,9 +147,7 @@ def stratum_difference(p, s1, s2, rng=None, col='stratum'):
         note = '、'.join(one) + ' はラベルが片方だけ(α が定義できない)ので検定しない'
     return {'比較': f'{s1} − {s2}',
             f'alpha_{s1}': round(a1, 3), f'alpha_{s2}': round(a2, 3), '差(α)': round(d, 3),
-            'p_exact(両側)': float(f'{pv:.4g}') if not np.isnan(pv) else np.nan,
-            f'excess_{s1}': round(excess_counts(*c1), 3), f'excess_{s2}': round(excess_counts(*c2), 3),
-            '差(excess)': round(excess_counts(*c1) - excess_counts(*c2), 3), '注': note}
+            'p_exact(両側)': float(f'{pv:.4g}') if not np.isnan(pv) else np.nan, '注': note}
 
 
 def chi2(tab):

@@ -3,12 +3,11 @@
 対象: 片側が ë / è、相手の強勢母音が e 以外の組(相手がラテン語の組、重い語尾の語は除く)。1組を1回数える。
 検定: kchr.stats.partner_test()(χ² の並べ替え検定、母音ごとの並べ替え検定と Holm 補正)。
 あわせて、相手が ê の組を除いた版(è–a・è–i の超過が ë–ê の裏返しかを見る)。
-出力(出力/03_e由来分析/[ReMのみ/]):
+出力(出力/03_e由来分析/ReMのみ/):
   stav_ms276_e_origin_partner_other[_test|_pairs].csv
   stav_ms276_e_origin_partner_other_no_e_long[_test].csv
-使い方: python steps/s05_partner_other.py [--labels rem|annotation]
+使い方: python steps/s05_partner_other.py
 """
-import argparse
 import sys
 from pathlib import Path
 
@@ -34,9 +33,9 @@ def run(w, strata, rng):
     return pd.DataFrame(cat_rows), pd.DataFrame(test_rows)
 
 
-def main(labels):
-    out = config.out_dir_e(labels)
-    w = pairs.other_vowel_words(labels)
+def main():
+    out = config.out_dir_e()
+    w = pairs.other_vowel_words()
     with np.errstate(divide='ignore', invalid='ignore'):
         cats, tests = run(w, ('2音節韻同士', '1音節韻同士', '3音節以上の韻同士', '混合・不明'), np.random.default_rng(SEED))
     cats.to_csv(out / 'stav_ms276_e_origin_partner_other.csv', index=False, encoding='utf-8-sig')
@@ -60,6 +59,4 @@ def main(labels):
 
 
 if __name__ == '__main__':
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--labels', choices=['rem', 'annotation'], default='rem')
-    main(ap.parse_args().labels)
+    main()

@@ -19,7 +19,7 @@ from kchr.stats import power  # noqa: E402
 
 
 def main():
-    out = config.out_dir_e('rem')
+    out = config.out_dir_e()
     t = pd.read_csv(out / 'stav_ms276_e_origin_stop_openness.csv')
     summary, curve = [], []
     for _, r in t[t['型'] == '開いた音節'].iterrows():

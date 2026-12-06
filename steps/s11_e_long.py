@@ -51,7 +51,7 @@ def partner_cat(r):
 
 
 def e_long_pairs():
-    w = pairs.load_words('rem')
+    w = pairs.load_words()
     pg = pd.read_csv(config.PAIRS, usecols=['rhyme1_rem_pos_gen', 'rhyme2_rem_pos_gen']).astype(str)
     own_pg = [pg.at[i, f'rhyme{s}_rem_pos_gen'] for i, s in zip(w['pair_index'], w['side'])]
     partner_pg = [pg.at[i, 'rhyme2_rem_pos_gen' if s == 1 else 'rhyme1_rem_pos_gen']
@@ -151,7 +151,7 @@ def spelling_summary(tok):
 
 
 def main():
-    out_e = config.out_dir_e('rem')
+    out_e = config.out_dir_e()
     config.OUT_SPELLING.mkdir(parents=True, exist_ok=True)
     pd.set_option('display.width', 250)
     pd.set_option('display.max_columns', 30)
